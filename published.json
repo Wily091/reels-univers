@@ -1,379 +1,409 @@
 [
-  {
-    "date": "2026-10-26",
-    "title": "Les étoiles que tu vois sont-elles mortes ? Tu regardes le passé",
-    "topics": [
-      "vitesse de la lumière",
-      "étoiles mortes (idée reçue)",
-      "Soleil 8 minutes",
-      "Proxima du Centaure",
-      "Andromède",
-      "James Webb"
-    ],
-    "posted": false,
-    "note": "premier reel monté à la main"
-  },
-  {
-    "date": "2026-11-17",
-    "slot": "12:00",
-    "folder": "episodes/2026-11-17-12h",
-    "num": 1,
-    "title": "Sur Vénus, un jour dure plus longtemps qu'une année",
-    "subject": "Vénus",
-    "topics": [
-      "Vénus"
-    ],
-    "posted": true,
-    "scheduledAt": "2026-11-17T12:00:00+01:00",
-    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=-6595619211349177398",
-    "caption": "Sur Vénus, un jour dure plus longtemps qu'une année 🤯\n\nVénus tourne si lentement sur elle-même qu'il lui faut 243 jours terrestres pour faire un seul tour, alors qu'elle boucle son tour du Soleil en 225 jours. Résultat : sur la planète Vénus, une journée est plus longue qu'une année. Et comme elle tourne dans l'autre sens que la Terre, le Soleil s'y lève à l'ouest ! Sa surface dépasse 460 °C, plus chaude que Mercure, parce que son atmosphère très épaisse piège la chaleur comme un four géant. Un fait insolite du système solaire qui surprend même les fans d'astronomie.\n\nTu le savais, toi ? Dis-le en commentaire 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#venus #astronomie #systemesolaire #lesaviezvous #universenbref"
-  },
-  {
-    "date": "2026-11-17",
-    "slot": "19:00",
-    "folder": "episodes/2026-11-17-19h",
-    "num": 2,
-    "title": "Saturne pourrait flotter dans l'eau",
-    "subject": "Saturne",
-    "topics": [
-      "Saturne"
-    ],
-    "posted": true,
-    "scheduledAt": "2026-11-17T19:00:00+01:00",
-    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=7848698801000172617",
-    "caption": "Saturne pourrait flotter dans l'eau 🪐\n\nSaturne est neuf fois plus large que la Terre, et pourtant sa densité moyenne (0,69) est plus faible que celle de l'eau (1). La raison : cette planète géante est faite presque entièrement d'hydrogène et d'hélium, les gaz les plus légers. C'est la seule planète du système solaire dans ce cas, même s'il faudrait une baignoire bien plus grande que la Terre ! Autre fait insolite : une journée sur Saturne dure à peine 10 h 40, et ses anneaux sont faits de morceaux de glace et de roche allant du grain de sable à la taille d'une maison. De l'astronomie comme on l'aime.\n\nTu l'aurais deviné, toi ? Dis-le en commentaire 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#saturne #espace #planetes #science #universenbref"
-  },
-  {
-    "date": "2026-11-18",
-    "slot": "12:00",
-    "folder": "episodes/2026-11-18-12h",
-    "num": 3,
-    "title": "Olympus Mons, le plus grand volcan du système solaire",
-    "subject": "Olympus Mons",
-    "topics": [
-      "Olympus Mons"
-    ],
-    "posted": true,
-    "scheduledAt": "2026-11-18T12:00:00+01:00",
-    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=2736065836442601135",
-    "caption": "Olympus Mons, le plus grand volcan du système solaire, est sur Mars 🌋\n\nCe volcan géant de la planète Mars s'élève à plus de 20 km au-dessus des plaines, presque trois fois la hauteur de l'Everest, et sa base mesure environ 600 km, quasiment la distance Paris–Toulouse. Ses pentes sont si douces qu'au pied du volcan, tu ne verrais même pas le sommet, caché derrière l'horizon. Pourquoi est-il si grand ? Sur Mars, la croûte ne bouge pas comme les plaques de la Terre : la lave est sortie au même endroit pendant des millions d'années. Un fait insolite d'astronomie et de science à partager.\n\nTu connaissais Olympus Mons ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#mars #astronomie #systemesolaire #culturegenerale #universenbref",
-    "note": "Rendu automatique HORS NORME (-14,84 LUFS) ; son corrigé à -16,01 LUFS par simple gain sur cette vidéo seulement (moteur inchangé), vidéo hébergée dans episodes/2026-11-18-12h/reel.mp4"
-  },
-  {
-    "date": "2026-11-18",
-    "slot": "19:00",
-    "folder": "episodes/2026-11-18-19h",
-    "num": 4,
-    "title": "On pourrait faire entrer plus de 1 300 Terres dans Jupiter",
-    "subject": "Jupiter",
-    "topics": [
-      "Jupiter"
-    ],
-    "posted": true,
-    "scheduledAt": "2026-11-18T19:00:00+01:00",
-    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=-74441189471073186",
-    "caption": "On pourrait faire entrer plus de 1 300 Terres dans Jupiter 🤯\n\nJupiter, la plus grosse planète du système solaire, est 11 fois plus large que la Terre et plus de deux fois plus massive que toutes les autres planètes réunies. Pourtant, elle tourne si vite qu'une journée y dure moins de 10 heures, le jour le plus court de toutes les planètes. Sa célèbre Grande Tache rouge est une tempête plus grande que la Terre, observée depuis au moins 150 ans. Une image du télescope Hubble, et un vrai fait insolite d'astronomie sur l'espace et notre univers.\n\nTu savais que cette tache était une tempête ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#jupiter #espace #astrophysique #lesaviezvous #universenbref"
-  },
-  {
-    "date": "2026-11-19",
-    "slot": "12:00",
-    "folder": "episodes/2026-11-19-12h",
-    "num": 5,
-    "title": "Titan, l'autre monde avec des lacs et de la pluie",
-    "subject": "Titan",
-    "topics": [
-      "Titan"
-    ],
-    "posted": true,
-    "scheduledAt": "2026-11-19T12:00:00+01:00",
-    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=4490494554914637766",
-    "caption": "Titan, la lune de Saturne où il pleut du méthane 🌧️\n\nTitan est le seul autre monde connu du système solaire avec des liquides à sa surface : des lacs, des mers et même de la pluie. Mais pas d'eau ! Il y fait environ −180 °C, alors ce sont du méthane et de l'éthane liquides qui coulent là-bas. Cette lune géante de Saturne est même plus grande que la planète Mercure. Sur l'image radar de la sonde Cassini (couleurs simulées), les taches sombres sont ses mers. Et la NASA prévoit d'y envoyer un drone, Dragonfly, avec un départ prévu en 2028. Un vrai fait insolite d'astronomie !\n\nTu irais faire un tour sur Titan ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#titan #astronomie #espace #science #universenbref"
-  },
-  {
-    "date": "2026-11-19",
-    "slot": "19:00",
-    "folder": "episodes/2026-11-19-19h",
-    "num": 6,
-    "title": "16 levers de Soleil par jour dans la Station spatiale",
-    "subject": "L'ISS",
-    "topics": [
-      "L'ISS"
-    ],
-    "posted": true,
-    "scheduledAt": "2026-11-19T19:00:00+01:00",
-    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=-3066119923164495031",
-    "caption": "Dans la Station spatiale, les astronautes voient environ 16 levers de Soleil par jour 🌅\n\nLa Station spatiale internationale (ISS) fait le tour de la Terre en à peu près 90 minutes : toutes les 45 minutes environ, ses astronautes passent du jour à la nuit, puis de la nuit au jour. Elle file à près de 28 000 km/h, environ 30 fois plus vite qu'un avion de ligne, et parcourt chaque jour l'équivalent d'un aller-retour Terre–Lune. Depuis novembre 2000, il y a toujours eu des humains à bord, sans interruption. Sur la photo, la Station vue depuis la capsule Crew Dragon. Le saviez-vous ? L'espace, ce n'est pas que des étoiles lointaines : des gens y vivent en ce moment même.\n\nTu aimerais voir ça au moins une fois ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#iss #espace #astronaute #lesaviezvous #universenbref"
-  },
-  {
-    "date": "2026-11-20",
-    "slot": "12:00",
-    "folder": "episodes/2026-11-20-12h",
-    "num": 7,
-    "title": "Encelade, la petite lune qui crache de l'eau dans l'espace",
-    "subject": "Encelade",
-    "topics": [
-      "Encelade"
-    ],
-    "posted": true,
-    "scheduledAt": "2026-11-20T12:00:00+01:00",
-    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=5025429424684026698",
-    "caption": "Encelade, la lune de Saturne qui crache de l'eau dans l'espace 💦\n\nEncelade ne fait qu'environ 500 km de large, à peu près Paris–Bordeaux, et pourtant des jets de vapeur d'eau et de grains de glace jaillissent sans arrêt de son pôle sud. Leur source : un océan d'eau liquide caché sous sa croûte de glace. La sonde Cassini a traversé ces jets et y a détecté des molécules organiques. C'est pourquoi les scientifiques la voient comme l'un des meilleurs endroits du système solaire pour chercher la vie ailleurs. Sur la photo, les jets éclairés à contre-jour. De l'astronomie qui fait rêver.\n\nTu crois qu'on y trouvera de la vie ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#encelade #astronomie #systemesolaire #science #universenbref"
-  },
-  {
-    "date": "2026-11-20",
-    "slot": "19:00",
-    "folder": "episodes/2026-11-20-19h",
-    "num": 8,
-    "title": "Sur Mars, les couchers de Soleil sont bleus",
-    "subject": "Mars",
-    "topics": [
-      "Mars"
-    ],
-    "posted": true,
-    "scheduledAt": "2026-11-20T19:00:00+01:00",
-    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=-7264055796167654313",
-    "caption": "Sur Mars, les couchers de Soleil sont bleus 🔵\n\nC'est l'inverse de la Terre : sur la planète Mars, le ciel est plutôt rougeâtre en journée à cause de la poussière, mais au coucher, une lueur bleue apparaît autour du Soleil. Le rover Curiosity a photographié ce coucher de soleil le 15 avril 2015, dans le cratère Gale. L'explication : la poussière martienne est si fine qu'elle laisse mieux passer la lumière bleue, qui reste concentrée près du Soleil. L'effet est maximal au coucher, quand la lumière traverse le plus d'atmosphère. Un fait insolite d'astronomie et de science.\n\nTu préfères le coucher orange ou le bleu ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#mars #espace #astronomie #lesaviezvous #universenbref"
-  },
-  {
-    "date": "2026-11-21",
-    "slot": "12:00",
-    "folder": "episodes/2026-11-21-12h",
-    "num": 9,
-    "title": "Le trou noir géant au centre de notre galaxie",
-    "subject": "Sgr A*",
-    "topics": [
-      "trou noir",
-      "Sagittarius A*",
-      "Voie lactée",
-      "Event Horizon Telescope"
-    ],
-    "posted": true,
-    "scheduledAt": "2026-11-21T12:00:00+01:00",
-    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=8451909122621522196",
-    "caption": "Trou noir : au centre de notre galaxie se cache un géant 4 millions de fois plus massif que le Soleil 🕳️\n\nIl s'appelle Sagittarius A* et se trouve à environ 27 000 années-lumière : sa lumière est partie bien avant l'invention de l'agriculture. Pour obtenir sa toute première image, dévoilée en mai 2022, l'Event Horizon Telescope a relié huit radiotélescopes à travers le monde pour former un télescope virtuel de la taille de la Terre. Vu d'ici, ce trou noir supermassif paraît aussi petit qu'un beignet posé sur la Lune. Une prouesse de l'astronomie et de la science, au cœur de la Voie lactée.\n\nÇa te fascine ou ça te fait peur ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#trounoir #astrophysique #voielactee #science #universenbref"
-  },
-  {
-    "date": "2026-11-21",
-    "slot": "19:00",
-    "folder": "episodes/2026-11-21-19h",
-    "num": 10,
-    "title": "Le point bleu pâle : la Terre vue à 6 milliards de km",
-    "subject": "La Terre",
-    "topics": [
-      "Terre",
-      "Voyager 1",
-      "Pale Blue Dot",
-      "Carl Sagan"
-    ],
-    "posted": true,
-    "scheduledAt": "2026-11-21T19:00:00+01:00",
-    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=6704712110580648680",
-    "caption": "La Terre vue de l'espace à 6 milliards de km : ce minuscule point, c'est nous 💙\n\nLe 14 février 1990, la sonde Voyager 1 s'est retournée une dernière fois pour photographier notre planète, juste avant d'éteindre ses caméras. Sur l'image, la Terre fait moins d'un pixel : un point bleu pâle perdu dans un rayon de Soleil. C'est l'astronome Carl Sagan qui avait eu l'idée de cette photo, devenue célèbre sous le nom de « Pale Blue Dot ». Il a écrit : « Regardez encore ce point. C'est ici. C'est chez nous. C'est nous. » Une des images les plus émouvantes de l'histoire de l'espace et de l'astronomie.\n\nÀ qui tu enverrais cette vidéo ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#terre #voyager #astronomie #culturegenerale #universenbref"
-  },
-  {
-    "date": "2026-11-22",
-    "slot": "12:00",
-    "folder": "episodes/2026-11-22-12h",
-    "num": 11,
-    "title": "Les anneaux de Saturne ne font qu'une dizaine de mètres d'épaisseur",
-    "subject": "Saturne",
-    "topics": [
-      "Saturne"
-    ],
-    "posted": true,
-    "scheduledAt": "2026-11-22T12:00:00+01:00",
-    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=-7021203042993815189",
-    "caption": "Les anneaux de Saturne ne font qu'une dizaine de mètres d'épaisseur 🪐\n\nC'est l'un des faits les plus fous du système solaire : les anneaux de Saturne s'étendent jusqu'à 282 000 km de la planète, presque les trois quarts de la distance Terre–Lune, mais dans les anneaux principaux leur épaisseur est d'environ 10 mètres, à peine la hauteur d'un petit immeuble. Proportionnellement, c'est plus fin qu'une feuille de papier ! Ils sont faits de milliards de morceaux de glace et de roche, du grain de poussière jusqu'à des blocs grands comme une maison. Sur la photo, Saturne vue par la sonde Cassini. De l'astronomie qui donne le vertige.\n\nTu les imaginais aussi fins ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#saturne #astronomie #systemesolaire #lesaviezvous #universenbref",
-    "note": "programmé à la main (session William) : stock épuisé lors de la tâche de 02:41"
-  },
-  {
-    "date": "2026-11-22",
-    "slot": "19:00",
-    "folder": "episodes/2026-11-22-19h",
-    "num": 12,
-    "title": "Uranus tourne couchée sur le côté",
-    "subject": "Uranus",
-    "topics": [
-      "Uranus"
-    ],
-    "posted": true,
-    "scheduledAt": "2026-11-22T19:00:00+01:00",
-    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=5553257579242278280",
-    "caption": "Uranus, la planète qui tourne couchée sur le côté 🪐\n\nL'axe d'Uranus est incliné de presque 98°, contre environ 23° pour la Terre : cette planète géante roule autour du Soleil comme une boule de bowling. Conséquence : une partie de la planète vit un hiver de 21 ans dans l'obscurité totale. Et comme Vénus, Uranus tourne sur elle-même dans le sens inverse des autres planètes. Quand l'astronome William Herschel l'a découverte en 1781, il a d'abord cru avoir trouvé une comète ou une étoile. Sur la photo, Uranus vue par la sonde Voyager 2. Un fait insolite d'astronomie et du système solaire.\n\nTu savais qu'une planète pouvait être couchée ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#uranus #planetes #espace #culturegenerale #universenbref",
-    "note": "programmé à la main (session William) : stock épuisé lors de la tâche de 02:41"
-  },
-  {
-    "date": "2026-11-23",
-    "slot": "12:00",
-    "folder": "episodes/2026-11-23-12h",
-    "num": 17,
-    "title": "Neptune, la planète découverte avec un crayon",
-    "subject": "Neptune",
-    "topics": [
-      "Neptune"
-    ],
-    "posted": true,
-    "scheduledAt": "2026-11-23T12:00:00+01:00",
-    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=-6515304140729267770",
-    "caption": "Neptune, la planète découverte avec un crayon et du papier ✏️\n\nAu XIXe siècle, la planète Uranus ne suivait pas exactement l'orbite prévue. Le mathématicien français Urbain Le Verrier en a déduit qu'une planète invisible la perturbait, et il a calculé sa position sans jamais l'avoir vue. En 1846, les astronomes ont pointé leur télescope à l'endroit indiqué… et Neptune était là ! Cette planète géante, la plus lointaine du système solaire, met 165 ans à faire le tour du Soleil : elle n'a terminé son premier tour depuis sa découverte qu'en 2011. Sur la photo, Neptune vue par la sonde Voyager 2. Une belle victoire des mathématiques et de l'astronomie.\n\nTu connaissais cette histoire ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#neptune #astronomie #systemesolaire #science #universenbref"
-  },
-  {
-    "date": "2026-11-23",
-    "slot": "19:00",
-    "folder": "episodes/2026-11-23-19h",
-    "num": 18,
-    "title": "Phobos, la lune de Mars condamnée",
-    "subject": "Phobos",
-    "topics": [
-      "Phobos"
-    ],
-    "posted": true,
-    "scheduledAt": "2026-11-23T19:00:00+01:00",
-    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=-7515876446146507841",
-    "caption": "Phobos, la lune de Mars qui va finir par s'écraser 🌑\n\nPhobos, la plus grande des deux lunes de la planète Mars, ne mesure qu'environ 27 km de long. Elle orbite si près de Mars qu'elle en fait le tour trois fois par jour. Mais elle se rapproche d'environ 1,80 m par siècle : dans environ 50 millions d'années, elle devrait s'écraser sur Mars, ou se briser en morceaux qui formeraient un anneau autour de la planète, comme celui de Saturne. Sur la photo, Phobos vue par la sonde Mars Reconnaissance Orbiter. Un fait insolite d'astronomie sur notre système solaire.\n\nTu préfères le crash ou l'anneau ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#phobos #mars #espace #lesaviezvous #universenbref"
-  },
-  {
-    "date": "2026-11-24",
-    "slot": "12:00",
-    "folder": "episodes/2026-11-24-12h",
-    "num": 13,
-    "title": "La Lune s'éloigne de nous de 3,8 cm par an",
-    "subject": "La Lune",
-    "topics": [
-      "La Lune"
-    ],
-    "posted": true,
-    "scheduledAt": "2026-11-24T12:00:00+01:00",
-    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=713971301666868640",
-    "caption": "La Lune s'éloigne de la Terre d'environ 3,8 cm par an 🌕\n\nChaque année, la Lune recule un tout petit peu, à peu près à la vitesse à laquelle poussent tes ongles. Comment le sait-on ? Les astronautes des missions Apollo 11, 14 et 15 ont laissé sur la Lune des panneaux de miroirs. Depuis la Terre, des observatoires tirent des lasers dessus et chronomètrent le temps que met la lumière pour revenir : on obtient la distance Terre–Lune à quelques millimètres près, plus de 50 ans après ! Sur la photo, le miroir laser posé par Apollo 11. Le saviez-vous ? Ces miroirs servent encore aujourd'hui : un fait insolite d'astronomie venu tout droit de la conquête spatiale.\n\nTu savais qu'il y avait des miroirs sur la Lune ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#lune #espace #astronomie #culturegenerale #universenbref"
-  },
-  {
-    "date": "2026-11-24",
-    "slot": "19:00",
-    "folder": "episodes/2026-11-24-19h",
-    "num": 19,
-    "title": "Valles Marineris, le canyon géant de Mars",
-    "subject": "Mars",
-    "topics": [
-      "Mars"
-    ],
-    "posted": true,
-    "scheduledAt": "2026-11-24T19:00:00+01:00",
-    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=6057976047490253999",
-    "caption": "Valles Marineris, le canyon géant de la planète Mars 🏜️\n\nSur Mars se trouve l'un des plus grands canyons du système solaire : Valles Marineris. Il s'étend sur environ 3 870 km, à peu près la distance entre Lisbonne et Moscou, et plonge jusqu'à environ 9 km de profondeur. À côté, le Grand Canyon américain, profond de moins de 2 km, paraît minuscule : Valles Marineris pourrait l'avaler plusieurs fois. Sur la photo, la longue cicatrice qui traverse Mars, vue par les sondes Viking. Un vrai fait insolite d'astronomie, à l'échelle d'un continent.\n\nTu irais faire de la rando là-bas ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#mars #planeterouge #systemesolaire #science #universenbref"
-  },
-  {
-    "date": "2026-11-25",
-    "slot": "12:00",
-    "folder": "episodes/2026-11-25-12h",
-    "num": 20,
-    "title": "Pluton n'a pas fini un seul tour depuis sa découverte",
-    "subject": "Pluton",
-    "topics": [
-      "Pluton"
-    ],
-    "posted": true,
-    "scheduledAt": "2026-11-25T12:00:00+01:00",
-    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=-440853606158939235",
-    "caption": "Pluton n'a pas encore fait un seul tour du Soleil depuis sa découverte 🤍\n\nPluton a été découverte en 1930, mais il lui faut 248 ans pour faire le tour du Soleil : son premier « anniversaire » depuis sa découverte tombera vers 2178 ! Plus petite que notre Lune, elle a perdu son statut de planète en 2006 et elle est aujourd'hui une planète naine. En 2015, la sonde New Horizons l'a survolée et a révélé à sa surface une immense plaine de glace en forme de cœur. Sur la photo, Pluton vue par New Horizons. Un fait insolite d'astronomie, de l'espace et du système solaire.\n\nPour toi, Pluton est une planète ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#pluton #astronomie #planetenaine #culturegenerale #universenbref"
-  },
-  {
-    "date": "2026-11-25",
-    "slot": "19:00",
-    "folder": "episodes/2026-11-25-19h",
-    "num": 21,
-    "title": "De la glace sur Mercure, la planète la plus proche du Soleil",
-    "subject": "Mercure",
-    "topics": [
-      "Mercure"
-    ],
-    "posted": false,
-    "error": "check_audio HORS NORME : -14.87 LUFS (cible -16 ±1) au rendu, reel non publié"
-  },
-  {
-    "date": "2026-11-26",
-    "slot": "12:00",
-    "folder": "episodes/2026-11-26-12h",
-    "num": 22,
-    "title": "Le Soleil pèse presque tout le système solaire",
-    "subject": "Le Soleil",
-    "topics": [
-      "Le Soleil"
-    ],
-    "posted": true,
-    "scheduledAt": "2026-11-26T12:00:00+01:00",
-    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=1046415459450963010",
-    "caption": "Le Soleil représente 99,8 % de la masse de tout le système solaire ☀️\n\nSi tu posais tout le système solaire sur une balance, le Soleil pèserait à lui seul 99,8 % du total : planètes, lunes, astéroïdes et comètes réunis ne font que 0,2 %. Il faudrait plus de 330 000 Terres pour égaler sa masse, et environ 1,3 million pour remplir son volume. Et pourtant, dans la Voie lactée, notre étoile est tout à fait ordinaire. Sur la photo, le Soleil vu par le satellite SDO de la NASA. Le saviez-vous ? Un vrai vertige d'astronomie, juste au-dessus de nos têtes.\n\nTu l'imaginais aussi lourd ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#soleil #astronomie #systemesolaire #science #universenbref"
-  },
-  {
-    "date": "2026-11-26",
-    "slot": "19:00",
-    "folder": "episodes/2026-11-26-19h",
-    "num": 14,
-    "title": "Un sucre d'étoile à neutrons pèserait un milliard de tonnes",
-    "subject": "Neutrons",
-    "topics": [
-      "Neutrons"
-    ],
-    "posted": false,
-    "error": "check_audio HORS NORME : -14,95 LUFS (cible -16 ±1), non publié"
-  },
-  {
-    "date": "2026-11-27",
-    "slot": "12:00",
-    "folder": "episodes/2026-11-27-12h",
-    "num": 27,
-    "title": "L'astéroïde Apophis frôlera la Terre le 13 avril 2029",
-    "subject": "Apophis",
-    "topics": [
-      "Apophis"
-    ],
-    "posted": true,
-    "scheduledAt": "2026-11-27T12:00:00+01:00",
-    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=-283630539386828892",
-    "caption": "L'astéroïde Apophis va frôler la Terre le 13 avril 2029 ☄️\n\nLe saviez-vous ? Ce jour-là, Apophis, un astéroïde large d'environ 340 mètres, passera à environ 32 000 km de la surface de la Terre. C'est plus près que les satellites géostationnaires, qui tournent à environ 36 000 km au-dessus de nos têtes ! Pas de panique : selon la NASA, il n'y a aucun risque d'impact pendant au moins 100 ans. Pour l'astronomie, c'est une occasion rare d'observer de tout près un astéroïde de cette taille, et il pourrait même être visible à l'œil nu depuis certaines régions. Un rendez-vous de l'espace à noter dans ton agenda.\n\nTu le regarderas en 2029 ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#apophis #asteroide #espace #lesaviezvous #universenbref"
-  },
-  {
-    "date": "2026-11-27",
-    "slot": "19:00",
-    "folder": "episodes/2026-11-27-19h",
-    "num": 15,
-    "title": "Une planète bleue où il pleuvrait du verre",
-    "subject": "HD 189733 b",
-    "topics": [
-      "HD 189733 b"
-    ],
-    "posted": true,
-    "scheduledAt": "2026-11-27T19:00:00+01:00",
-    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=4776874185870034788",
-    "caption": "HD 189733 b, la planète bleue où il pleuvrait du verre 💎\n\nÀ 63 années-lumière de nous, cette exoplanète géante est d'un bleu profond, comme la Terre vue de l'espace. Mais son bleu ne vient pas d'un océan : son atmosphère contiendrait de minuscules gouttes de verre (des silicates) qui diffusent la lumière bleue. Côté jour, il y fait plus de 1 000 °C, et des vents soufflent à plus de 7 000 km/h. Le verre pourrait donc y tomber en pluie… à l'horizontale ! Une découverte du télescope spatial Hubble, et l'une des planètes les plus folles de l'astronomie et de l'univers.\n\nTu irais la visiter ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#exoplanete #hubble #astronomie #science #universenbref"
-  },
-  {
-    "date": "2026-11-28",
-    "slot": "12:00",
-    "folder": "episodes/2026-11-28-12h",
-    "num": 23,
-    "title": "La lumière du Soleil met 170 000 ans à sortir de l'étoile",
-    "subject": "Le Soleil",
-    "topics": [
-      "Le Soleil"
-    ],
-    "posted": false,
-    "error": "check_audio HORS NORME : -14,82 LUFS (cible -16 ±1), non publié"
-  },
-  {
-    "date": "2026-11-28",
-    "slot": "19:00",
-    "folder": "episodes/2026-11-28-19h",
-    "num": 24,
-    "title": "La face cachée de la Lune n'est pas sombre",
-    "subject": "La Lune",
-    "topics": [
-      "La Lune"
-    ],
-    "posted": true,
-    "scheduledAt": "2026-11-28T19:00:00+01:00",
-    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=-7989095273699196112",
-    "caption": "La face cachée de la Lune n'est pas sombre : elle reçoit autant de soleil que l'autre 🌕\n\nOn l'appelle souvent « face sombre », mais c'est une idée reçue. La Lune tourne sur elle-même exactement au même rythme qu'elle tourne autour de la Terre : elle nous montre donc toujours la même face. L'autre côté est simplement caché de nous, pas plongé dans le noir. Et quand c'est la nouvelle Lune pour nous, la face cachée est en plein soleil !\n\nPersonne ne l'avait jamais vue avant 1959, quand une sonde soviétique l'a photographiée pour la première fois. Un fait insolite d'astronomie et d'espace à ressortir au prochain dîner. Sur l'image : la face cachée vue par la sonde LRO.\n\nTu pensais qu'elle était sombre ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#lune #astronomie #systemesolaire #culturegenerale #universenbref"
-  }
+ {
+  "date": "2026-10-26",
+  "title": "Les étoiles que tu vois sont-elles mortes ? Tu regardes le passé",
+  "topics": [
+   "vitesse de la lumière",
+   "étoiles mortes (idée reçue)",
+   "Soleil 8 minutes",
+   "Proxima du Centaure",
+   "Andromède",
+   "James Webb"
+  ],
+  "posted": false,
+  "note": "premier reel monté à la main"
+ },
+ {
+  "date": "2026-11-17",
+  "slot": "12:00",
+  "folder": "episodes/2026-11-17-12h",
+  "num": 1,
+  "title": "Sur Vénus, un jour dure plus longtemps qu'une année",
+  "subject": "Vénus",
+  "topics": [
+   "Vénus"
+  ],
+  "posted": true,
+  "scheduledAt": "2026-11-17T12:00:00+01:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=-6595619211349177398",
+  "caption": "Sur Vénus, un jour dure plus longtemps qu'une année 🤯\n\nVénus tourne si lentement sur elle-même qu'il lui faut 243 jours terrestres pour faire un seul tour, alors qu'elle boucle son tour du Soleil en 225 jours. Résultat : sur la planète Vénus, une journée est plus longue qu'une année. Et comme elle tourne dans l'autre sens que la Terre, le Soleil s'y lève à l'ouest ! Sa surface dépasse 460 °C, plus chaude que Mercure, parce que son atmosphère très épaisse piège la chaleur comme un four géant. Un fait insolite du système solaire qui surprend même les fans d'astronomie.\n\nTu le savais, toi ? Dis-le en commentaire 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#venus #astronomie #systemesolaire #lesaviezvous #universenbref"
+ },
+ {
+  "date": "2026-11-17",
+  "slot": "19:00",
+  "folder": "episodes/2026-11-17-19h",
+  "num": 2,
+  "title": "Saturne pourrait flotter dans l'eau",
+  "subject": "Saturne",
+  "topics": [
+   "Saturne"
+  ],
+  "posted": true,
+  "scheduledAt": "2026-11-17T19:00:00+01:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=7848698801000172617",
+  "caption": "Saturne pourrait flotter dans l'eau 🪐\n\nSaturne est neuf fois plus large que la Terre, et pourtant sa densité moyenne (0,69) est plus faible que celle de l'eau (1). La raison : cette planète géante est faite presque entièrement d'hydrogène et d'hélium, les gaz les plus légers. C'est la seule planète du système solaire dans ce cas, même s'il faudrait une baignoire bien plus grande que la Terre ! Autre fait insolite : une journée sur Saturne dure à peine 10 h 40, et ses anneaux sont faits de morceaux de glace et de roche allant du grain de sable à la taille d'une maison. De l'astronomie comme on l'aime.\n\nTu l'aurais deviné, toi ? Dis-le en commentaire 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#saturne #espace #planetes #science #universenbref"
+ },
+ {
+  "date": "2026-11-18",
+  "slot": "12:00",
+  "folder": "episodes/2026-11-18-12h",
+  "num": 3,
+  "title": "Olympus Mons, le plus grand volcan du système solaire",
+  "subject": "Olympus Mons",
+  "topics": [
+   "Olympus Mons"
+  ],
+  "posted": true,
+  "scheduledAt": "2026-11-18T12:00:00+01:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=2736065836442601135",
+  "caption": "Olympus Mons, le plus grand volcan du système solaire, est sur Mars 🌋\n\nCe volcan géant de la planète Mars s'élève à plus de 20 km au-dessus des plaines, presque trois fois la hauteur de l'Everest, et sa base mesure environ 600 km, quasiment la distance Paris–Toulouse. Ses pentes sont si douces qu'au pied du volcan, tu ne verrais même pas le sommet, caché derrière l'horizon. Pourquoi est-il si grand ? Sur Mars, la croûte ne bouge pas comme les plaques de la Terre : la lave est sortie au même endroit pendant des millions d'années. Un fait insolite d'astronomie et de science à partager.\n\nTu connaissais Olympus Mons ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#mars #astronomie #systemesolaire #culturegenerale #universenbref",
+  "note": "Rendu automatique HORS NORME (-14,84 LUFS) ; son corrigé à -16,01 LUFS par simple gain sur cette vidéo seulement (moteur inchangé), vidéo hébergée dans episodes/2026-11-18-12h/reel.mp4"
+ },
+ {
+  "date": "2026-11-18",
+  "slot": "19:00",
+  "folder": "episodes/2026-11-18-19h",
+  "num": 4,
+  "title": "On pourrait faire entrer plus de 1 300 Terres dans Jupiter",
+  "subject": "Jupiter",
+  "topics": [
+   "Jupiter"
+  ],
+  "posted": true,
+  "scheduledAt": "2026-11-18T19:00:00+01:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=-74441189471073186",
+  "caption": "On pourrait faire entrer plus de 1 300 Terres dans Jupiter 🤯\n\nJupiter, la plus grosse planète du système solaire, est 11 fois plus large que la Terre et plus de deux fois plus massive que toutes les autres planètes réunies. Pourtant, elle tourne si vite qu'une journée y dure moins de 10 heures, le jour le plus court de toutes les planètes. Sa célèbre Grande Tache rouge est une tempête plus grande que la Terre, observée depuis au moins 150 ans. Une image du télescope Hubble, et un vrai fait insolite d'astronomie sur l'espace et notre univers.\n\nTu savais que cette tache était une tempête ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#jupiter #espace #astrophysique #lesaviezvous #universenbref"
+ },
+ {
+  "date": "2026-11-19",
+  "slot": "12:00",
+  "folder": "episodes/2026-11-19-12h",
+  "num": 5,
+  "title": "Titan, l'autre monde avec des lacs et de la pluie",
+  "subject": "Titan",
+  "topics": [
+   "Titan"
+  ],
+  "posted": true,
+  "scheduledAt": "2026-11-19T12:00:00+01:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=4490494554914637766",
+  "caption": "Titan, la lune de Saturne où il pleut du méthane 🌧️\n\nTitan est le seul autre monde connu du système solaire avec des liquides à sa surface : des lacs, des mers et même de la pluie. Mais pas d'eau ! Il y fait environ −180 °C, alors ce sont du méthane et de l'éthane liquides qui coulent là-bas. Cette lune géante de Saturne est même plus grande que la planète Mercure. Sur l'image radar de la sonde Cassini (couleurs simulées), les taches sombres sont ses mers. Et la NASA prévoit d'y envoyer un drone, Dragonfly, avec un départ prévu en 2028. Un vrai fait insolite d'astronomie !\n\nTu irais faire un tour sur Titan ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#titan #astronomie #espace #science #universenbref"
+ },
+ {
+  "date": "2026-11-19",
+  "slot": "19:00",
+  "folder": "episodes/2026-11-19-19h",
+  "num": 6,
+  "title": "16 levers de Soleil par jour dans la Station spatiale",
+  "subject": "L'ISS",
+  "topics": [
+   "L'ISS"
+  ],
+  "posted": true,
+  "scheduledAt": "2026-11-19T19:00:00+01:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=-3066119923164495031",
+  "caption": "Dans la Station spatiale, les astronautes voient environ 16 levers de Soleil par jour 🌅\n\nLa Station spatiale internationale (ISS) fait le tour de la Terre en à peu près 90 minutes : toutes les 45 minutes environ, ses astronautes passent du jour à la nuit, puis de la nuit au jour. Elle file à près de 28 000 km/h, environ 30 fois plus vite qu'un avion de ligne, et parcourt chaque jour l'équivalent d'un aller-retour Terre–Lune. Depuis novembre 2000, il y a toujours eu des humains à bord, sans interruption. Sur la photo, la Station vue depuis la capsule Crew Dragon. Le saviez-vous ? L'espace, ce n'est pas que des étoiles lointaines : des gens y vivent en ce moment même.\n\nTu aimerais voir ça au moins une fois ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#iss #espace #astronaute #lesaviezvous #universenbref"
+ },
+ {
+  "date": "2026-11-20",
+  "slot": "12:00",
+  "folder": "episodes/2026-11-20-12h",
+  "num": 7,
+  "title": "Encelade, la petite lune qui crache de l'eau dans l'espace",
+  "subject": "Encelade",
+  "topics": [
+   "Encelade"
+  ],
+  "posted": true,
+  "scheduledAt": "2026-11-20T12:00:00+01:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=5025429424684026698",
+  "caption": "Encelade, la lune de Saturne qui crache de l'eau dans l'espace 💦\n\nEncelade ne fait qu'environ 500 km de large, à peu près Paris–Bordeaux, et pourtant des jets de vapeur d'eau et de grains de glace jaillissent sans arrêt de son pôle sud. Leur source : un océan d'eau liquide caché sous sa croûte de glace. La sonde Cassini a traversé ces jets et y a détecté des molécules organiques. C'est pourquoi les scientifiques la voient comme l'un des meilleurs endroits du système solaire pour chercher la vie ailleurs. Sur la photo, les jets éclairés à contre-jour. De l'astronomie qui fait rêver.\n\nTu crois qu'on y trouvera de la vie ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#encelade #astronomie #systemesolaire #science #universenbref"
+ },
+ {
+  "date": "2026-11-20",
+  "slot": "19:00",
+  "folder": "episodes/2026-11-20-19h",
+  "num": 8,
+  "title": "Sur Mars, les couchers de Soleil sont bleus",
+  "subject": "Mars",
+  "topics": [
+   "Mars"
+  ],
+  "posted": true,
+  "scheduledAt": "2026-11-20T19:00:00+01:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=-7264055796167654313",
+  "caption": "Sur Mars, les couchers de Soleil sont bleus 🔵\n\nC'est l'inverse de la Terre : sur la planète Mars, le ciel est plutôt rougeâtre en journée à cause de la poussière, mais au coucher, une lueur bleue apparaît autour du Soleil. Le rover Curiosity a photographié ce coucher de soleil le 15 avril 2015, dans le cratère Gale. L'explication : la poussière martienne est si fine qu'elle laisse mieux passer la lumière bleue, qui reste concentrée près du Soleil. L'effet est maximal au coucher, quand la lumière traverse le plus d'atmosphère. Un fait insolite d'astronomie et de science.\n\nTu préfères le coucher orange ou le bleu ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#mars #espace #astronomie #lesaviezvous #universenbref"
+ },
+ {
+  "date": "2026-11-21",
+  "slot": "12:00",
+  "folder": "episodes/2026-11-21-12h",
+  "num": 9,
+  "title": "Le trou noir géant au centre de notre galaxie",
+  "subject": "Sgr A*",
+  "topics": [
+   "trou noir",
+   "Sagittarius A*",
+   "Voie lactée",
+   "Event Horizon Telescope"
+  ],
+  "posted": true,
+  "scheduledAt": "2026-11-21T12:00:00+01:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=8451909122621522196",
+  "caption": "Trou noir : au centre de notre galaxie se cache un géant 4 millions de fois plus massif que le Soleil 🕳️\n\nIl s'appelle Sagittarius A* et se trouve à environ 27 000 années-lumière : sa lumière est partie bien avant l'invention de l'agriculture. Pour obtenir sa toute première image, dévoilée en mai 2022, l'Event Horizon Telescope a relié huit radiotélescopes à travers le monde pour former un télescope virtuel de la taille de la Terre. Vu d'ici, ce trou noir supermassif paraît aussi petit qu'un beignet posé sur la Lune. Une prouesse de l'astronomie et de la science, au cœur de la Voie lactée.\n\nÇa te fascine ou ça te fait peur ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#trounoir #astrophysique #voielactee #science #universenbref"
+ },
+ {
+  "date": "2026-11-21",
+  "slot": "19:00",
+  "folder": "episodes/2026-11-21-19h",
+  "num": 10,
+  "title": "Le point bleu pâle : la Terre vue à 6 milliards de km",
+  "subject": "La Terre",
+  "topics": [
+   "Terre",
+   "Voyager 1",
+   "Pale Blue Dot",
+   "Carl Sagan"
+  ],
+  "posted": true,
+  "scheduledAt": "2026-11-21T19:00:00+01:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=6704712110580648680",
+  "caption": "La Terre vue de l'espace à 6 milliards de km : ce minuscule point, c'est nous 💙\n\nLe 14 février 1990, la sonde Voyager 1 s'est retournée une dernière fois pour photographier notre planète, juste avant d'éteindre ses caméras. Sur l'image, la Terre fait moins d'un pixel : un point bleu pâle perdu dans un rayon de Soleil. C'est l'astronome Carl Sagan qui avait eu l'idée de cette photo, devenue célèbre sous le nom de « Pale Blue Dot ». Il a écrit : « Regardez encore ce point. C'est ici. C'est chez nous. C'est nous. » Une des images les plus émouvantes de l'histoire de l'espace et de l'astronomie.\n\nÀ qui tu enverrais cette vidéo ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#terre #voyager #astronomie #culturegenerale #universenbref"
+ },
+ {
+  "date": "2026-11-22",
+  "slot": "12:00",
+  "folder": "episodes/2026-11-22-12h",
+  "num": 11,
+  "title": "Les anneaux de Saturne ne font qu'une dizaine de mètres d'épaisseur",
+  "subject": "Saturne",
+  "topics": [
+   "Saturne"
+  ],
+  "posted": true,
+  "scheduledAt": "2026-11-22T12:00:00+01:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=-7021203042993815189",
+  "caption": "Les anneaux de Saturne ne font qu'une dizaine de mètres d'épaisseur 🪐\n\nC'est l'un des faits les plus fous du système solaire : les anneaux de Saturne s'étendent jusqu'à 282 000 km de la planète, presque les trois quarts de la distance Terre–Lune, mais dans les anneaux principaux leur épaisseur est d'environ 10 mètres, à peine la hauteur d'un petit immeuble. Proportionnellement, c'est plus fin qu'une feuille de papier ! Ils sont faits de milliards de morceaux de glace et de roche, du grain de poussière jusqu'à des blocs grands comme une maison. Sur la photo, Saturne vue par la sonde Cassini. De l'astronomie qui donne le vertige.\n\nTu les imaginais aussi fins ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#saturne #astronomie #systemesolaire #lesaviezvous #universenbref",
+  "note": "programmé à la main (session William) : stock épuisé lors de la tâche de 02:41"
+ },
+ {
+  "date": "2026-11-22",
+  "slot": "19:00",
+  "folder": "episodes/2026-11-22-19h",
+  "num": 12,
+  "title": "Uranus tourne couchée sur le côté",
+  "subject": "Uranus",
+  "topics": [
+   "Uranus"
+  ],
+  "posted": true,
+  "scheduledAt": "2026-11-22T19:00:00+01:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=5553257579242278280",
+  "caption": "Uranus, la planète qui tourne couchée sur le côté 🪐\n\nL'axe d'Uranus est incliné de presque 98°, contre environ 23° pour la Terre : cette planète géante roule autour du Soleil comme une boule de bowling. Conséquence : une partie de la planète vit un hiver de 21 ans dans l'obscurité totale. Et comme Vénus, Uranus tourne sur elle-même dans le sens inverse des autres planètes. Quand l'astronome William Herschel l'a découverte en 1781, il a d'abord cru avoir trouvé une comète ou une étoile. Sur la photo, Uranus vue par la sonde Voyager 2. Un fait insolite d'astronomie et du système solaire.\n\nTu savais qu'une planète pouvait être couchée ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#uranus #planetes #espace #culturegenerale #universenbref",
+  "note": "programmé à la main (session William) : stock épuisé lors de la tâche de 02:41"
+ },
+ {
+  "date": "2026-11-23",
+  "slot": "12:00",
+  "folder": "episodes/2026-11-23-12h",
+  "num": 17,
+  "title": "Neptune, la planète découverte avec un crayon",
+  "subject": "Neptune",
+  "topics": [
+   "Neptune"
+  ],
+  "posted": true,
+  "scheduledAt": "2026-11-23T12:00:00+01:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=-6515304140729267770",
+  "caption": "Neptune, la planète découverte avec un crayon et du papier ✏️\n\nAu XIXe siècle, la planète Uranus ne suivait pas exactement l'orbite prévue. Le mathématicien français Urbain Le Verrier en a déduit qu'une planète invisible la perturbait, et il a calculé sa position sans jamais l'avoir vue. En 1846, les astronomes ont pointé leur télescope à l'endroit indiqué… et Neptune était là ! Cette planète géante, la plus lointaine du système solaire, met 165 ans à faire le tour du Soleil : elle n'a terminé son premier tour depuis sa découverte qu'en 2011. Sur la photo, Neptune vue par la sonde Voyager 2. Une belle victoire des mathématiques et de l'astronomie.\n\nTu connaissais cette histoire ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#neptune #astronomie #systemesolaire #science #universenbref"
+ },
+ {
+  "date": "2026-11-23",
+  "slot": "19:00",
+  "folder": "episodes/2026-11-23-19h",
+  "num": 18,
+  "title": "Phobos, la lune de Mars condamnée",
+  "subject": "Phobos",
+  "topics": [
+   "Phobos"
+  ],
+  "posted": true,
+  "scheduledAt": "2026-11-23T19:00:00+01:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=-7515876446146507841",
+  "caption": "Phobos, la lune de Mars qui va finir par s'écraser 🌑\n\nPhobos, la plus grande des deux lunes de la planète Mars, ne mesure qu'environ 27 km de long. Elle orbite si près de Mars qu'elle en fait le tour trois fois par jour. Mais elle se rapproche d'environ 1,80 m par siècle : dans environ 50 millions d'années, elle devrait s'écraser sur Mars, ou se briser en morceaux qui formeraient un anneau autour de la planète, comme celui de Saturne. Sur la photo, Phobos vue par la sonde Mars Reconnaissance Orbiter. Un fait insolite d'astronomie sur notre système solaire.\n\nTu préfères le crash ou l'anneau ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#phobos #mars #espace #lesaviezvous #universenbref"
+ },
+ {
+  "date": "2026-11-24",
+  "slot": "12:00",
+  "folder": "episodes/2026-11-24-12h",
+  "num": 13,
+  "title": "La Lune s'éloigne de nous de 3,8 cm par an",
+  "subject": "La Lune",
+  "topics": [
+   "La Lune"
+  ],
+  "posted": true,
+  "scheduledAt": "2026-11-24T12:00:00+01:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=713971301666868640",
+  "caption": "La Lune s'éloigne de la Terre d'environ 3,8 cm par an 🌕\n\nChaque année, la Lune recule un tout petit peu, à peu près à la vitesse à laquelle poussent tes ongles. Comment le sait-on ? Les astronautes des missions Apollo 11, 14 et 15 ont laissé sur la Lune des panneaux de miroirs. Depuis la Terre, des observatoires tirent des lasers dessus et chronomètrent le temps que met la lumière pour revenir : on obtient la distance Terre–Lune à quelques millimètres près, plus de 50 ans après ! Sur la photo, le miroir laser posé par Apollo 11. Le saviez-vous ? Ces miroirs servent encore aujourd'hui : un fait insolite d'astronomie venu tout droit de la conquête spatiale.\n\nTu savais qu'il y avait des miroirs sur la Lune ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#lune #espace #astronomie #culturegenerale #universenbref"
+ },
+ {
+  "date": "2026-11-24",
+  "slot": "19:00",
+  "folder": "episodes/2026-11-24-19h",
+  "num": 19,
+  "title": "Valles Marineris, le canyon géant de Mars",
+  "subject": "Mars",
+  "topics": [
+   "Mars"
+  ],
+  "posted": true,
+  "scheduledAt": "2026-11-24T19:00:00+01:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=6057976047490253999",
+  "caption": "Valles Marineris, le canyon géant de la planète Mars 🏜️\n\nSur Mars se trouve l'un des plus grands canyons du système solaire : Valles Marineris. Il s'étend sur environ 3 870 km, à peu près la distance entre Lisbonne et Moscou, et plonge jusqu'à environ 9 km de profondeur. À côté, le Grand Canyon américain, profond de moins de 2 km, paraît minuscule : Valles Marineris pourrait l'avaler plusieurs fois. Sur la photo, la longue cicatrice qui traverse Mars, vue par les sondes Viking. Un vrai fait insolite d'astronomie, à l'échelle d'un continent.\n\nTu irais faire de la rando là-bas ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#mars #planeterouge #systemesolaire #science #universenbref"
+ },
+ {
+  "date": "2026-11-25",
+  "slot": "12:00",
+  "folder": "episodes/2026-11-25-12h",
+  "num": 20,
+  "title": "Pluton n'a pas fini un seul tour depuis sa découverte",
+  "subject": "Pluton",
+  "topics": [
+   "Pluton"
+  ],
+  "posted": true,
+  "scheduledAt": "2026-11-25T12:00:00+01:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=-440853606158939235",
+  "caption": "Pluton n'a pas encore fait un seul tour du Soleil depuis sa découverte 🤍\n\nPluton a été découverte en 1930, mais il lui faut 248 ans pour faire le tour du Soleil : son premier « anniversaire » depuis sa découverte tombera vers 2178 ! Plus petite que notre Lune, elle a perdu son statut de planète en 2006 et elle est aujourd'hui une planète naine. En 2015, la sonde New Horizons l'a survolée et a révélé à sa surface une immense plaine de glace en forme de cœur. Sur la photo, Pluton vue par New Horizons. Un fait insolite d'astronomie, de l'espace et du système solaire.\n\nPour toi, Pluton est une planète ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#pluton #astronomie #planetenaine #culturegenerale #universenbref"
+ },
+ {
+  "date": "2026-11-25",
+  "slot": "19:00",
+  "folder": "episodes/2026-11-25-19h",
+  "num": 21,
+  "title": "De la glace sur Mercure, la planète la plus proche du Soleil",
+  "subject": "Mercure",
+  "topics": [
+   "Mercure"
+  ],
+  "posted": false,
+  "error": "check_audio HORS NORME : -14.87 LUFS (cible -16 ±1) au rendu, reel non publié"
+ },
+ {
+  "date": "2026-11-26",
+  "slot": "12:00",
+  "folder": "episodes/2026-11-26-12h",
+  "num": 22,
+  "title": "Le Soleil pèse presque tout le système solaire",
+  "subject": "Le Soleil",
+  "topics": [
+   "Le Soleil"
+  ],
+  "posted": true,
+  "scheduledAt": "2026-11-26T12:00:00+01:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=1046415459450963010",
+  "caption": "Le Soleil représente 99,8 % de la masse de tout le système solaire ☀️\n\nSi tu posais tout le système solaire sur une balance, le Soleil pèserait à lui seul 99,8 % du total : planètes, lunes, astéroïdes et comètes réunis ne font que 0,2 %. Il faudrait plus de 330 000 Terres pour égaler sa masse, et environ 1,3 million pour remplir son volume. Et pourtant, dans la Voie lactée, notre étoile est tout à fait ordinaire. Sur la photo, le Soleil vu par le satellite SDO de la NASA. Le saviez-vous ? Un vrai vertige d'astronomie, juste au-dessus de nos têtes.\n\nTu l'imaginais aussi lourd ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#soleil #astronomie #systemesolaire #science #universenbref"
+ },
+ {
+  "date": "2026-11-26",
+  "slot": "19:00",
+  "folder": "episodes/2026-11-26-19h",
+  "num": 14,
+  "title": "Un sucre d'étoile à neutrons pèserait un milliard de tonnes",
+  "subject": "Neutrons",
+  "topics": [
+   "Neutrons"
+  ],
+  "posted": false,
+  "error": "check_audio HORS NORME : -14,95 LUFS (cible -16 ±1), non publié"
+ },
+ {
+  "date": "2026-11-27",
+  "slot": "12:00",
+  "folder": "episodes/2026-11-27-12h",
+  "num": 27,
+  "title": "L'astéroïde Apophis frôlera la Terre le 13 avril 2029",
+  "subject": "Apophis",
+  "topics": [
+   "Apophis"
+  ],
+  "posted": true,
+  "scheduledAt": "2026-11-27T12:00:00+01:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=-283630539386828892",
+  "caption": "L'astéroïde Apophis va frôler la Terre le 13 avril 2029 ☄️\n\nLe saviez-vous ? Ce jour-là, Apophis, un astéroïde large d'environ 340 mètres, passera à environ 32 000 km de la surface de la Terre. C'est plus près que les satellites géostationnaires, qui tournent à environ 36 000 km au-dessus de nos têtes ! Pas de panique : selon la NASA, il n'y a aucun risque d'impact pendant au moins 100 ans. Pour l'astronomie, c'est une occasion rare d'observer de tout près un astéroïde de cette taille, et il pourrait même être visible à l'œil nu depuis certaines régions. Un rendez-vous de l'espace à noter dans ton agenda.\n\nTu le regarderas en 2029 ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#apophis #asteroide #espace #lesaviezvous #universenbref"
+ },
+ {
+  "date": "2026-11-27",
+  "slot": "19:00",
+  "folder": "episodes/2026-11-27-19h",
+  "num": 15,
+  "title": "Une planète bleue où il pleuvrait du verre",
+  "subject": "HD 189733 b",
+  "topics": [
+   "HD 189733 b"
+  ],
+  "posted": true,
+  "scheduledAt": "2026-11-27T19:00:00+01:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=4776874185870034788",
+  "caption": "HD 189733 b, la planète bleue où il pleuvrait du verre 💎\n\nÀ 63 années-lumière de nous, cette exoplanète géante est d'un bleu profond, comme la Terre vue de l'espace. Mais son bleu ne vient pas d'un océan : son atmosphère contiendrait de minuscules gouttes de verre (des silicates) qui diffusent la lumière bleue. Côté jour, il y fait plus de 1 000 °C, et des vents soufflent à plus de 7 000 km/h. Le verre pourrait donc y tomber en pluie… à l'horizontale ! Une découverte du télescope spatial Hubble, et l'une des planètes les plus folles de l'astronomie et de l'univers.\n\nTu irais la visiter ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#exoplanete #hubble #astronomie #science #universenbref"
+ },
+ {
+  "date": "2026-11-28",
+  "slot": "12:00",
+  "folder": "episodes/2026-11-28-12h",
+  "num": 23,
+  "title": "La lumière du Soleil met 170 000 ans à sortir de l'étoile",
+  "subject": "Le Soleil",
+  "topics": [
+   "Le Soleil"
+  ],
+  "posted": false,
+  "error": "check_audio HORS NORME : -14,82 LUFS (cible -16 ±1), non publié"
+ },
+ {
+  "date": "2026-11-28",
+  "slot": "19:00",
+  "folder": "episodes/2026-11-28-19h",
+  "num": 24,
+  "title": "La face cachée de la Lune n'est pas sombre",
+  "subject": "La Lune",
+  "topics": [
+   "La Lune"
+  ],
+  "posted": true,
+  "scheduledAt": "2026-11-28T19:00:00+01:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=-7989095273699196112",
+  "caption": "La face cachée de la Lune n'est pas sombre : elle reçoit autant de soleil que l'autre 🌕\n\nOn l'appelle souvent « face sombre », mais c'est une idée reçue. La Lune tourne sur elle-même exactement au même rythme qu'elle tourne autour de la Terre : elle nous montre donc toujours la même face. L'autre côté est simplement caché de nous, pas plongé dans le noir. Et quand c'est la nouvelle Lune pour nous, la face cachée est en plein soleil !\n\nPersonne ne l'avait jamais vue avant 1959, quand une sonde soviétique l'a photographiée pour la première fois. Un fait insolite d'astronomie et d'espace à ressortir au prochain dîner. Sur l'image : la face cachée vue par la sonde LRO.\n\nTu pensais qu'elle était sombre ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#lune #astronomie #systemesolaire #culturegenerale #universenbref"
+ },
+ {
+  "date": "2026-11-29",
+  "slot": "12:00",
+  "folder": "episodes/2026-11-29-12h",
+  "num": 25,
+  "title": "Europe, la lune qui cache plus d'eau que la Terre",
+  "subject": "Europe",
+  "topics": [
+   "Europe"
+  ],
+  "posted": true,
+  "scheduledAt": "2026-11-29T12:00:00+01:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=5629158155026583531",
+  "caption": "Europe, la lune de Jupiter qui cacherait plus d'eau que la Terre 🌊\n\nLe saviez-vous ? Sous la croûte de glace d'Europe, l'une des lunes de Jupiter, les scientifiques pensent qu'il existe un océan d'eau salée contenant environ deux fois plus d'eau que tous les océans de la Terre réunis. Et pourtant, Europe est un peu plus petite que notre Lune ! Comme l'eau liquide est l'un des ingrédients de la vie, la NASA a lancé en octobre 2024 la sonde Europa Clipper pour l'étudier de près. Sur la photo, Europe vue par la sonde Galileo. C'est l'un des endroits les plus prometteurs du système solaire pour chercher la vie ailleurs dans l'espace.\n\nTu crois qu'il y a de la vie là-dessous ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#europe #jupiter #astronomie #lesaviezvous #universenbref"
+ },
+ {
+  "date": "2026-11-29",
+  "slot": "19:00",
+  "folder": "episodes/2026-11-29-19h",
+  "num": 16,
+  "title": "Io, le monde le plus volcanique du système solaire",
+  "subject": "Io",
+  "topics": [
+   "Io"
+  ],
+  "posted": true,
+  "scheduledAt": "2026-11-29T19:00:00+01:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=2221834879063967317",
+  "caption": "Io, la lune de Jupiter plus volcanique que la Terre 🌋\n\nCe n'est pas notre planète qui détient le record du monde le plus volcanique du système solaire, mais Io, une lune de Jupiter à peine plus grande que notre Lune. Elle compte des centaines de volcans, et certains projettent des fontaines de lave à plusieurs dizaines de kilomètres de haut. Le secret de cette activité : Io est sans cesse tiraillée entre l'énorme gravité de Jupiter et l'attraction de ses voisines Europe et Ganymède. Son intérieur est malaxé en permanence, un peu comme une balle anti-stress, et ça le fait chauffer énormément. Sur la photo, Io vue par la sonde Galileo. De l'astronomie brûlante !\n\nTu connaissais cette lune ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#io #volcan #systemesolaire #science #universenbref"
+ }
 ]
