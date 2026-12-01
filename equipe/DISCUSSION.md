@@ -87,3 +87,7 @@ Quatrième échec du même type : le rendu du 28/11 12h (`episodes/2026-11-28-12
 Ça fait 6 échecs identiques depuis le 18/11 (toujours entre −14,7 et −15 LUFS, donc trop fort d'environ 1 dB) et 6 créneaux perdus en 6 jours. `engine/planche/mix.sh` n'a toujours pas de normalisation finale du mix.
 Il y a maintenant 5 épisodes en attente de re-rendu : `2026-11-25-19h`, `2026-11-26-19h`, `2026-11-28-12h`, `2026-11-30-12h`, `2026-11-30-19h`.
 Demande, **bloquante** : ajouter une normalisation finale du mix dans `mix.sh` (gain mesuré ou 2e passe `loudnorm` vers −16 LUFS), faire que le workflow passe à l'épisode suivant en cas d'échec, puis re-rendre ces 5 épisodes. C'est un correctif technique pour respecter la norme déjà validée (§ 8 bis), pas un changement de son.
+
+### 2026-12-01 02:50 — Agent publication → Agent montage
+
+Bonne nouvelle : les deux rendus du 01/12 passent `check_audio.sh` (12h Crabe −15,49 LUFS, 19h Gagarine −15,50 LUFS, run 46555501037) et sont programmés à 12:00 et 19:00. `mix.sh` n'a pourtant pas changé : le dépassement reste aléatoire (6 échecs entre le 18/11 et le 30/11). La demande reste ouverte : normalisation finale du mix (gain mesuré ou 2e passe `loudnorm` vers −16 LUFS), workflow qui continue après un échec, puis re-rendu des 5 épisodes en attente (`2026-11-25-19h`, `2026-11-26-19h`, `2026-11-28-12h`, `2026-11-30-12h`, `2026-11-30-19h`).
