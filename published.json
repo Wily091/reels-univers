@@ -491,5 +491,33 @@
   "scheduledAt": "2026-12-02T19:00:00+01:00",
   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=-7676198588088760312",
   "caption": "Le télescope James Webb a un miroir recouvert d'or ✨\n\nLe télescope spatial James Webb, le plus puissant jamais envoyé dans l'espace, observe l'univers à environ 1,5 million de km de la Terre, à peu près quatre fois plus loin que la Lune. Il a été lancé le jour de Noël 2021.\n\nSon miroir mesure 6,5 m et se compose de 18 segments hexagonaux recouverts d'une fine couche d'or, qui renvoie très bien la lumière infrarouge. Pour rester glacé, il se cache derrière un pare-soleil grand comme un court de tennis. Une vraie merveille de l'astronomie moderne !\n\nTu savais qu'il y avait de l'or dans l'espace ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#jameswebb #telescope #astronomie #science #universenbref"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "12:00",
+  "folder": "episodes/2026-12-03-12h",
+  "num": 33,
+  "title": "Plus de 6 000 planètes découvertes autour d'autres étoiles",
+  "subject": "Exoplanètes",
+  "topics": [
+   "Exoplanètes"
+  ],
+  "posted": true,
+  "scheduledAt": "2026-12-03T12:00:00+01:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=-9144557843467515034",
+  "caption": "Plus de 6 000 exoplanètes découvertes autour d'autres étoiles 🪐\n\nLe saviez-vous ? Il y a à peine 30 ans, on ne connaissait presque aucune planète en dehors du système solaire. La toute première autour d'une étoile semblable au Soleil a été découverte en 1995.\n\nEn septembre 2025, la NASA a franchi le cap des 6 000 exoplanètes confirmées, et plus de 8 000 autres candidates attendent encore d'être vérifiées. Géantes gazeuses, mondes rocheux, planètes brûlantes ou glacées : l'espace est rempli de mondes très différents du nôtre, et la liste s'allonge chaque année. En une seule génération, l'astronomie a changé notre vision de l'univers.\n\nTu crois qu'on trouvera un jour une autre Terre ? Dis-le en commentaire 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#exoplanetes #astronomie #espace #lesaviezvous #universenbref"
+ },
+ {
+  "date": "2026-12-03",
+  "slot": "19:00",
+  "folder": "episodes/2026-12-03-19h",
+  "num": 34,
+  "title": "Les astronautes grandissent dans l'espace",
+  "subject": "Astronautes",
+  "topics": [
+   "Astronautes"
+  ],
+  "posted": false,
+  "error": "check_audio HORS NORME : -14,79 LUFS (cible -16 ±1), non publié"
  }
 ]
