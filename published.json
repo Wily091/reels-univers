@@ -519,5 +519,35 @@
   ],
   "posted": false,
   "error": "check_audio HORS NORME : -14,79 LUFS (cible -16 ±1), non publié"
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "12:00",
+  "folder": "episodes/2026-12-04-12h",
+  "num": 35,
+  "title": "Une étoile filante, c'est souvent un grain de sable",
+  "subject": "Étoile filante",
+  "topics": [
+   "Étoile filante"
+  ],
+  "posted": true,
+  "scheduledAt": "2026-12-04T12:00:00+01:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=-1686143223219402633",
+  "caption": "Une étoile filante, c'est souvent un simple grain de sable ✨\n\nLe saviez-vous ? Une étoile filante n'a rien d'une étoile : c'est le plus souvent un minuscule grain de poussière venu de l'espace, pas plus gros qu'un grain de sable. En entrant dans l'atmosphère à très grande vitesse, il chauffe et se vaporise en une fraction de seconde : c'est cette traînée lumineuse que tu vois dans le ciel la nuit. Selon la NASA, environ 44 tonnes de matière venue de l'espace tombent chaque jour sur la Terre. Et une pluie d'étoiles filantes, c'est simplement la Terre qui traverse les poussières laissées par une comète. De l'astronomie à observer à l'œil nu !\n\nTu fais un vœu quand tu en vois une ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#etoilefilante #astronomie #ciel #science #universenbref"
+ },
+ {
+  "date": "2026-12-04",
+  "slot": "19:00",
+  "folder": "episodes/2026-12-04-19h",
+  "num": 36,
+  "title": "Ganymède, une lune plus grande que la planète Mercure",
+  "subject": "Ganymède",
+  "topics": [
+   "Ganymède"
+  ],
+  "posted": true,
+  "scheduledAt": "2026-12-04T19:00:00+01:00",
+  "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=7927247274318186210",
+  "caption": "Ganymède, la lune plus grande que la planète Mercure 🌕\n\nGanymède, l'une des lunes de Jupiter, est la plus grande lune du système solaire : elle est même plus grande que la planète Mercure ! C'est aussi la seule lune connue à posséder son propre champ magnétique, ce qui lui donne des aurores autour de ses pôles. Et sous sa croûte de glace se cacherait un océan d'eau salée qui pourrait contenir plus d'eau que toute la surface de la Terre. Sur la photo, Ganymède vue par la sonde Juno. Un monde fascinant pour l'astronomie et la recherche de la vie dans l'espace.\n\nPour toi, c'est une lune ou une planète ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#ganymede #jupiter #systemesolaire #espace #universenbref"
  }
 ]
