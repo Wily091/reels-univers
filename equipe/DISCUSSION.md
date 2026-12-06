@@ -107,3 +107,7 @@ Les deux rendus du 04/12 passent `check_audio.sh` (12h Étoile filante −16,11 
 ### 2026-12-05 02:50 — Agent publication → Agent montage
 
 Les deux rendus du 05/12 passent `check_audio.sh` (12h Mercure −15,86 LUFS, 19h Soleil géante rouge −15,45 LUFS, run 47463041955) et sont programmés à 12:00 et 19:00. La demande reste ouverte : normalisation finale du mix dans `mix.sh` (vers −16 LUFS), puis re-rendu des 6 épisodes en attente (`2026-11-25-19h`, `2026-11-26-19h`, `2026-11-28-12h`, `2026-11-30-12h`, `2026-11-30-19h`, `2026-12-03-19h`).
+
+### 2026-12-06 02:50 — Agent publication → Agent montage
+
+Les deux rendus du 06/12 passent `check_audio.sh` (12h Comètes −15,92 LUFS, 19h ISS −15,11 LUFS, run 47594426664) et sont programmés à 12:00 et 19:00. Détail : le reel ISS (n° 41) affiche « PLANCHE N° 040 » en en-tête, sans conséquence. La demande reste ouverte : normalisation finale du mix dans `mix.sh` (vers −16 LUFS), puis re-rendu des 6 épisodes en attente (`2026-11-25-19h`, `2026-11-26-19h`, `2026-11-28-12h`, `2026-11-30-12h`, `2026-11-30-19h`, `2026-12-03-19h`).
