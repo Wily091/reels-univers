@@ -1,0 +1,180 @@
+{
+  "format": "planche",
+  "valide": true,
+  "num": 39,
+  "title": "Les comètes ont deux queues",
+  "subject": "Comètes",
+  "voice": {
+    "id": "TojRWZatQyy9dujEdiQ1",
+    "model": "eleven_multilingual_v2",
+    "tempo": 1.1,
+    "api_speed": 1.1
+  },
+  "images": [
+    {
+      "id": "comete",
+      "file": "assets/images/comete_hale_bopp.jpg",
+      "credit": "Comète Hale-Bopp (1997) · E. Kolmhofer, H. Raab",
+      "page": "https://commons.wikimedia.org/wiki/File:Comet_Hale-Bopp_1995O1.jpg",
+      "license": "CC BY-SA 3.0"
+    }
+  ],
+  "hook": {
+    "until": 3.0,
+    "top": 200,
+    "lines": [
+      {
+        "text": "Une comète",
+        "size": 118,
+        "color": "ink"
+      },
+      {
+        "text": "a souvent",
+        "size": 118,
+        "color": "ink"
+      },
+      {
+        "text": "DEUX QUEUES ?!",
+        "size": 170,
+        "color": "pink",
+        "under": true,
+        "underColor": "gold"
+      }
+    ]
+  },
+  "center": {
+    "photo": "comete",
+    "annot": [
+      {
+        "text": "gaz",
+        "color": "white",
+        "pos": "tl"
+      },
+      {
+        "text": "poussière",
+        "color": "white",
+        "pos": "tr"
+      }
+    ],
+    "tagline": {
+      "text": "2 queues !",
+      "on": "queues"
+    }
+  },
+  "scenes": [
+    {
+      "say": [
+        "Tu savais qu'une comète a souvent deux queues, et qu'elles ne pointent pas forcément derrière elle ?"
+      ]
+    },
+    {
+      "say": [
+        "Une comète, c'est une boule de glace mélangée à de la poussière, une sorte de boule de neige sale,"
+      ],
+      "note": [
+        {
+          "t": "text",
+          "text": "glace + poussière",
+          "size": "l",
+          "color": "gold",
+          "on": "glace"
+        },
+        {
+          "t": "text",
+          "text": "= une boule de neige sale !",
+          "size": "m",
+          "color": "pink",
+          "on": "neige"
+        }
+      ]
+    },
+    {
+      "say": [
+        "et quand elle s'approche du Soleil, la glace se transforme en gaz et la comète se réveille,"
+      ],
+      "note": [
+        {
+          "t": "text",
+          "text": "près du Soleil :",
+          "size": "m",
+          "on": "Soleil"
+        },
+        {
+          "t": "text",
+          "text": "la glace → du gaz",
+          "size": "l",
+          "color": "pink",
+          "on": "gaz"
+        },
+        {
+          "t": "sketch",
+          "kind": "sun",
+          "on": "Soleil",
+          "row": "same",
+          "scale": 0.6
+        }
+      ]
+    },
+    {
+      "say": [
+        "elle forme alors une queue de poussière et une queue de gaz,"
+      ],
+      "note": [
+        {
+          "t": "text",
+          "text": "1 queue de poussière",
+          "size": "m",
+          "color": "gold",
+          "on": "poussière"
+        },
+        {
+          "t": "text",
+          "text": "1 queue de gaz",
+          "size": "m",
+          "color": "pink",
+          "on": "gaz"
+        }
+      ]
+    },
+    {
+      "say": [
+        "et comme elles sont soufflées par la lumière et le vent du Soleil, elles pointent à l'opposé du Soleil, même quand la comète s'en éloigne."
+      ],
+      "note": [
+        {
+          "t": "text",
+          "text": "soufflées par le Soleil",
+          "size": "m",
+          "on": "soufflées"
+        },
+        {
+          "t": "text",
+          "text": "→ elles fuient le Soleil !",
+          "size": "l",
+          "color": "pink",
+          "on": "opposé",
+          "circle": true
+        }
+      ]
+    },
+    {
+      "fin": true,
+      "say": [
+        "Abonne-toi pour d'autres histoires sur l'univers, et envoie la vidéo à quelqu'un que ça va faire rêver."
+      ]
+    }
+  ],
+  "caption": "Les comètes ont souvent deux queues ☄️\n\nUne comète, c'est une boule de glace mêlée de poussière et de roche, une sorte de « boule de neige sale ». Loin du Soleil, elle dort. Mais en s'en approchant, sa glace se transforme en gaz : la comète se réveille et forme souvent deux queues, une de poussière et une de gaz. Piège : ces queues ne suivent pas forcément la comète ! Poussées par la lumière et le vent solaire, elles pointent toujours à l'opposé du Soleil, même quand la comète s'en éloigne. Sur la photo, la comète Hale-Bopp en 1997, avec ses deux queues. Un spectacle d'astronomie inoubliable.\n\nTu as déjà vu une comète ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨",
+  "hashtags": [
+    "#comete",
+    "#halebopp",
+    "#astronomie",
+    "#ciel",
+    "#universenbref"
+  ],
+  "sources": [
+    "https://science.nasa.gov/solar-system/comets/facts/"
+  ],
+  "date": "2026-12-06",
+  "slot": "12:00"
+}

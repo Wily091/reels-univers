@@ -1,0 +1,175 @@
+{
+  "format": "planche",
+  "valide": true,
+  "num": 40,
+  "title": "Dans la Station spatiale, la gravité est presque la même que sur Terre",
+  "subject": "ISS",
+  "voice": {
+    "id": "TojRWZatQyy9dujEdiQ1",
+    "model": "eleven_multilingual_v2",
+    "tempo": 1.1,
+    "api_speed": 1.1
+  },
+  "images": [
+    {
+      "id": "iss",
+      "file": "assets/images/iss_crew_dragon_2021.jpg",
+      "credit": "La Station spatiale vue de Crew Dragon · NASA",
+      "page": "https://www.nasa.gov/international-space-station/",
+      "license": "Domaine public (NASA)"
+    }
+  ],
+  "hook": {
+    "until": 3.0,
+    "top": 200,
+    "lines": [
+      {
+        "text": "Les astronautes",
+        "size": 118,
+        "color": "ink"
+      },
+      {
+        "text": "flottent… mais la gravité",
+        "size": 118,
+        "color": "ink"
+      },
+      {
+        "text": "est LÀ ?!",
+        "size": 170,
+        "color": "pink",
+        "under": true,
+        "underColor": "gold"
+      }
+    ]
+  },
+  "center": {
+    "photo": "iss",
+    "tagline": {
+      "text": "90 % de la gravité !",
+      "on": "gravité"
+    }
+  },
+  "scenes": [
+    {
+      "say": [
+        "Tu savais que dans la Station spatiale, les astronautes flottent alors qu'il y a encore de la gravité ?"
+      ]
+    },
+    {
+      "say": [
+        "À cette altitude, la gravité est encore d'environ quatre-vingt-dix pour cent de celle qu'on a au sol,"
+      ],
+      "note": [
+        {
+          "t": "text",
+          "text": "gravité là-haut :",
+          "size": "m",
+          "on": "gravité"
+        },
+        {
+          "t": "text",
+          "text": "~ 90 %",
+          "size": "xl",
+          "color": "pink",
+          "on": "quatre-vingt-dix",
+          "circle": true
+        }
+      ]
+    },
+    {
+      "say": [
+        "alors s'ils flottent, c'est parce qu'ils tombent, puisque la station tombe en permanence vers la Terre,"
+      ],
+      "note": [
+        {
+          "t": "text",
+          "text": "ils flottent car…",
+          "size": "m",
+          "on": "flottent"
+        },
+        {
+          "t": "text",
+          "text": "ils tombent !",
+          "size": "xl",
+          "color": "gold",
+          "on": "tombent"
+        },
+        {
+          "t": "sketch",
+          "kind": "arrowdown",
+          "on": "tombe",
+          "row": "same",
+          "scale": 0.6
+        }
+      ]
+    },
+    {
+      "say": [
+        "mais elle va tellement vite qu'elle rate le sol en continu, du coup elle tourne autour de la Terre en chute libre,"
+      ],
+      "note": [
+        {
+          "t": "text",
+          "text": "si vite qu'elle",
+          "size": "m",
+          "on": "vite"
+        },
+        {
+          "t": "text",
+          "text": "rate le sol !",
+          "size": "l",
+          "color": "pink",
+          "on": "rate"
+        },
+        {
+          "t": "sketch",
+          "kind": "orbit",
+          "on": "tourne",
+          "scale": 0.6
+        }
+      ]
+    },
+    {
+      "say": [
+        "et tout ce qui est à bord tombe avec elle, à la même vitesse."
+      ],
+      "note": [
+        {
+          "t": "text",
+          "text": "tout tombe ensemble",
+          "size": "l",
+          "color": "gold",
+          "on": "tombe avec"
+        },
+        {
+          "t": "text",
+          "text": "= l'apesanteur",
+          "size": "m",
+          "color": "pink",
+          "on": "vitesse",
+          "under": true
+        }
+      ]
+    },
+    {
+      "fin": true,
+      "say": [
+        "Abonne-toi pour d'autres histoires sur l'univers, et envoie la vidéo à quelqu'un que ça va faire rêver."
+      ]
+    }
+  ],
+  "caption": "Dans la Station spatiale, la gravité est presque la même que sur Terre 🧑‍🚀\n\nC'est une idée reçue : les astronautes ne flottent pas parce qu'il n'y a pas de gravité. À l'altitude de la Station spatiale internationale (ISS), environ 400 km, la gravité vaut encore à peu près 90 % de celle qu'on ressent au sol ! S'ils flottent, c'est parce qu'ils tombent : la station chute en permanence vers la Terre, mais elle va si vite qu'elle « rate » le sol et tourne autour de la planète. Tout ce qui est à bord tombe avec elle, à la même vitesse : c'est ça, l'apesanteur. Sur la photo, l'ISS vue depuis la capsule Crew Dragon. De la physique de l'espace expliquée simplement.\n\nTu pensais qu'il n'y avait pas de gravité ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨",
+  "hashtags": [
+    "#iss",
+    "#apesanteur",
+    "#physique",
+    "#ideerecue",
+    "#universenbref"
+  ],
+  "sources": [
+    "https://www.nasa.gov/international-space-station/space-station-facts-and-figures/",
+    "https://www.thenakedscientists.com/articles/questions/what-altitude-does-weightlessness-begin"
+  ],
+  "date": "2026-12-06",
+  "slot": "19:00"
+}
