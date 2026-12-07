@@ -1,0 +1,175 @@
+{
+  "format": "planche",
+  "valide": true,
+  "num": 42,
+  "title": "La Lune géante à l'horizon est une illusion",
+  "subject": "La Lune",
+  "voice": {
+    "id": "TojRWZatQyy9dujEdiQ1",
+    "model": "eleven_multilingual_v2",
+    "tempo": 1.1,
+    "api_speed": 1.1
+  },
+  "images": [
+    {
+      "id": "lune",
+      "file": "assets/images/pleine_lune.jpg",
+      "credit": "Pleine Lune · Gregory H. Revera",
+      "page": "https://commons.wikimedia.org/wiki/File:FullMoon2010.jpg",
+      "license": "CC BY-SA 3.0"
+    }
+  ],
+  "hook": {
+    "until": 3.0,
+    "top": 200,
+    "lines": [
+      {
+        "text": "La Lune géante",
+        "size": 118,
+        "color": "ink"
+      },
+      {
+        "text": "à l'horizon,",
+        "size": 118,
+        "color": "ink"
+      },
+      {
+        "text": "c'est une ILLUSION ?!",
+        "size": 170,
+        "color": "pink",
+        "under": true,
+        "underColor": "gold"
+      }
+    ]
+  },
+  "center": {
+    "photo": "lune",
+    "tagline": {
+      "text": "même taille !",
+      "on": "énorme"
+    }
+  },
+  "scenes": [
+    {
+      "say": [
+        "Tu as déjà vu une pleine Lune énorme, juste au-dessus de l'horizon ?"
+      ]
+    },
+    {
+      "say": [
+        "En fait, c'est une illusion, parce qu'en photo, avec le même réglage, elle a exactement la même largeur à l'horizon qu'en haut du ciel,"
+      ],
+      "note": [
+        {
+          "t": "text",
+          "text": "c'est une illusion !",
+          "size": "l",
+          "color": "pink",
+          "on": "illusion",
+          "circle": true
+        },
+        {
+          "t": "text",
+          "text": "en photo : même taille",
+          "size": "m",
+          "color": "gold",
+          "on": "photo"
+        }
+      ]
+    },
+    {
+      "say": [
+        "c'est ton cerveau qui te trompe,"
+      ],
+      "note": [
+        {
+          "t": "text",
+          "text": "c'est ton cerveau",
+          "size": "l",
+          "on": "cerveau"
+        },
+        {
+          "t": "text",
+          "text": "qui te trompe !",
+          "size": "l",
+          "color": "pink",
+          "on": "trompe"
+        }
+      ]
+    },
+    {
+      "say": [
+        "et on observe cette illusion depuis des milliers d'années sans encore l'expliquer complètement,"
+      ],
+      "note": [
+        {
+          "t": "text",
+          "text": "depuis des millénaires",
+          "size": "m",
+          "on": "milliers"
+        },
+        {
+          "t": "text",
+          "text": "pas encore expliquée !",
+          "size": "m",
+          "color": "gold",
+          "on": "expliquer"
+        },
+        {
+          "t": "sketch",
+          "kind": "hourglass",
+          "on": "années",
+          "row": "same",
+          "scale": 0.6
+        }
+      ]
+    },
+    {
+      "say": [
+        "alors fais le test, tends le bras et cache la Lune avec le bout de ton doigt, que ce soit à l'horizon ou en haut du ciel."
+      ],
+      "note": [
+        {
+          "t": "text",
+          "text": "le test :",
+          "size": "m",
+          "on": "test"
+        },
+        {
+          "t": "text",
+          "text": "cache-la avec ton doigt",
+          "size": "l",
+          "color": "pink",
+          "on": "doigt",
+          "under": true
+        },
+        {
+          "t": "sketch",
+          "kind": "moon",
+          "on": "Lune",
+          "row": "same",
+          "scale": 0.6
+        }
+      ]
+    },
+    {
+      "fin": true,
+      "say": [
+        "Abonne-toi pour d'autres histoires sur l'univers, et envoie la vidéo à quelqu'un que ça va faire rêver."
+      ]
+    }
+  ],
+  "caption": "La Lune géante à l'horizon est une illusion d'optique 🌕\n\nQuand la pleine Lune se lève, elle paraît énorme au-dessus de l'horizon. Pourtant, en photo avec les mêmes réglages, elle a exactement la même taille qu'en haut du ciel : c'est notre cerveau qui nous trompe ! Cette « illusion lunaire » est observée depuis l'Antiquité, et les scientifiques n'arrivent toujours pas à l'expliquer complètement. Fais le test : tends le bras et cache la Lune avec le bout de ton doigt, à l'horizon comme en haut du ciel, ça marche à chaque fois. Un phénomène d'astronomie à vérifier toi-même.\n\nTu vas faire le test ce soir ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨",
+  "hashtags": [
+    "#lune",
+    "#illusion",
+    "#astronomie",
+    "#pleinelune",
+    "#universenbref"
+  ],
+  "sources": [
+    "https://science.nasa.gov/solar-system/moon/the-moon-illusion-why-does-the-moon-look-so-big-sometimes/"
+  ],
+  "date": "2026-12-07",
+  "slot": "19:00"
+}
