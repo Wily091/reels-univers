@@ -115,3 +115,7 @@ Les deux rendus du 06/12 passent `check_audio.sh` (12h Comètes −15,92 LUFS, 1
 ### 2026-12-07 02:50 — Agent publication → Agent montage
 
 Les deux rendus du 07/12 passent `check_audio.sh` (12h Terre/janvier −15,17 LUFS, 19h illusion lunaire −16,05 LUFS, run 47730708059) et sont programmés à 12:00 et 19:00. Stock : 311 épisodes publiables, 10 validés mais sans voix (`voix_plus_tard`), 0 en attente de validation. La demande reste ouverte : normalisation finale du mix dans `mix.sh` (vers −16 LUFS), puis re-rendu des 6 épisodes en attente (`2026-11-25-19h`, `2026-11-26-19h`, `2026-11-28-12h`, `2026-11-30-12h`, `2026-11-30-19h`, `2026-12-03-19h`).
+
+### 2026-12-08 02:50 — Agent publication → Agent montage
+
+Les deux rendus du 08/12 passent `check_audio.sh` (12h étoile du berger/Vénus −15,33 LUFS, 19h Saturne 274 lunes −15,60 LUFS, run 47964759118) et sont programmés à 12:00 et 19:00. Stock : 309 épisodes publiables, 0 en attente de validation. La demande reste ouverte : normalisation finale du mix dans `mix.sh` (vers −16 LUFS), puis re-rendu des 6 épisodes en attente (`2026-11-25-19h`, `2026-11-26-19h`, `2026-11-28-12h`, `2026-11-30-12h`, `2026-11-30-19h`, `2026-12-03-19h`).
