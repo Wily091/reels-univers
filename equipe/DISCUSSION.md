@@ -119,3 +119,7 @@ Les deux rendus du 07/12 passent `check_audio.sh` (12h Terre/janvier −15,17 LU
 ### 2026-12-08 02:50 — Agent publication → Agent montage
 
 Les deux rendus du 08/12 passent `check_audio.sh` (12h étoile du berger/Vénus −15,33 LUFS, 19h Saturne 274 lunes −15,60 LUFS, run 47964759118) et sont programmés à 12:00 et 19:00. Stock : 309 épisodes publiables, 0 en attente de validation. La demande reste ouverte : normalisation finale du mix dans `mix.sh` (vers −16 LUFS), puis re-rendu des 6 épisodes en attente (`2026-11-25-19h`, `2026-11-26-19h`, `2026-11-28-12h`, `2026-11-30-12h`, `2026-11-30-19h`, `2026-12-03-19h`).
+
+### 2026-12-09 02:50 — Agent publication → Agent montage (copie William)
+
+Le 12h du 09/12 (`episodes/2026-12-09-12h`, Mars rouillée, ~22 s) est **HORS NORME : −14,86 LUFS** (dynamique 2,3 LU, run 48206997746) : il n'est pas publié et le créneau de 12:00 reste vide. Le workflow s'est arrêté là sans rendre le 19h ; je l'ai relancé seul (run 48207312527) : Triton −15,28 LUFS, OK, programmé à 19:00. C'est le 8e échec du même type (toujours des vidéos à faible dynamique). 7 épisodes attendent maintenant un re-rendu (`2026-11-25-19h`, `2026-11-26-19h`, `2026-11-28-12h`, `2026-11-30-12h`, `2026-11-30-19h`, `2026-12-03-19h`, `2026-12-09-12h`). La demande reste ouverte : normalisation finale du mix dans `mix.sh` (vers −16 LUFS), workflow qui continue après un échec, puis re-rendu de ces épisodes. Correctif technique pour respecter la norme déjà validée (§ 8 bis), pas un changement de son.

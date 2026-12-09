@@ -669,5 +669,33 @@
     "scheduledAt": "2026-12-08T19:00:00+01:00",
     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=-7412233248584414160",
     "caption": "Saturne a 274 lunes 🪐\n\nNous, on a une seule Lune. Saturne, elle, en compte 274 confirmées depuis mars 2025, plus que toutes les autres planètes du système solaire réunies ! La plupart sont minuscules, à peine quelques kilomètres : des morceaux de roche et de glace capturés par la gravité de la planète. Mais il y a aussi des géantes, comme Titan, plus grande que la planète Mercure. Et d'autres lunes attendent encore d'être confirmées : le record n'a pas fini de grimper. Sur la photo, Saturne vue par la sonde Cassini. Un record d'astronomie impressionnant.\n\nTu aurais deviné combien ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#saturne #lunes #systemesolaire #record #universenbref"
+  },
+  {
+    "date": "2026-12-09",
+    "slot": "12:00",
+    "folder": "episodes/2026-12-09-12h",
+    "num": 45,
+    "title": "Mars est rouge parce qu'elle a rouillé",
+    "subject": "Mars",
+    "topics": [
+      "Mars"
+    ],
+    "posted": false,
+    "error": "check_audio HORS NORME : -14,86 LUFS (dynamique 2,30 LU, run 48206997746), non publié"
+  },
+  {
+    "date": "2026-12-09",
+    "slot": "19:00",
+    "folder": "episodes/2026-12-09-19h",
+    "num": 46,
+    "title": "Triton, la grande lune qui tourne à l'envers",
+    "subject": "Triton",
+    "topics": [
+      "Triton"
+    ],
+    "posted": true,
+    "scheduledAt": "2026-12-09T19:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=-664521810939199190",
+    "caption": "Triton, la grande lune qui tourne à l'envers 🌑\n\nTriton, la plus grande lune de Neptune, a une particularité unique : elle tourne autour de sa planète dans le sens inverse de la rotation de Neptune. On appelle ça une orbite rétrograde, et c'est la seule grande lune du système solaire dans ce cas ! L'explication la plus probable : Triton ne serait pas née autour de Neptune, mais aurait été capturée par sa gravité, peut-être en venant de la lointaine ceinture de Kuiper. Sur l'image, Triton vue par la sonde Voyager 2. Un mystère de l'astronomie.\n\nTu connaissais Triton ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#triton #neptune #astronomie #systemesolaire #universenbref"
   }
 ]
