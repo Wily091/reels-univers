@@ -1,0 +1,166 @@
+{
+  "format": "planche",
+  "valide": true,
+  "num": 46,
+  "title": "Triton, la grande lune qui tourne à l'envers",
+  "subject": "Triton",
+  "voice": {
+    "id": "TojRWZatQyy9dujEdiQ1",
+    "model": "eleven_multilingual_v2",
+    "tempo": 1.1,
+    "api_speed": 1.1
+  },
+  "images": [
+    {
+      "id": "triton",
+      "file": "assets/images/triton_voyager2.jpg",
+      "credit": "Triton vue par Voyager 2 · NASA/JPL/USGS",
+      "page": "https://science.nasa.gov/neptune/moons/triton/",
+      "license": "Domaine public (NASA)"
+    }
+  ],
+  "hook": {
+    "until": 3.0,
+    "top": 200,
+    "lines": [
+      {
+        "text": "Cette grande lune",
+        "size": 118,
+        "color": "ink"
+      },
+      {
+        "text": "tourne",
+        "size": 118,
+        "color": "ink"
+      },
+      {
+        "text": "À L'ENVERS ?!",
+        "size": 170,
+        "color": "pink",
+        "under": true,
+        "underColor": "gold"
+      }
+    ]
+  },
+  "center": {
+    "photo": "triton",
+    "tagline": {
+      "text": "elle tourne à l'envers !",
+      "on": "envers"
+    }
+  },
+  "scenes": [
+    {
+      "say": [
+        "Tu savais qu'il existe une grande lune qui tourne à l'envers ?"
+      ]
+    },
+    {
+      "say": [
+        "Elle s'appelle Triton, et elle tourne autour de Neptune,"
+      ],
+      "note": [
+        {
+          "t": "text",
+          "text": "Triton",
+          "size": "xl",
+          "color": "pink",
+          "on": "Triton"
+        },
+        {
+          "t": "text",
+          "text": "lune de Neptune",
+          "size": "m",
+          "color": "gold",
+          "on": "Neptune"
+        }
+      ]
+    },
+    {
+      "say": [
+        "alors que presque toutes les grandes lunes tournent dans le même sens que la rotation de leur planète, Triton, elle, fait l'inverse,"
+      ],
+      "note": [
+        {
+          "t": "text",
+          "text": "les autres : même sens",
+          "size": "m",
+          "on": "même sens"
+        },
+        {
+          "t": "text",
+          "text": "Triton : à l'envers !",
+          "size": "l",
+          "color": "pink",
+          "on": "inverse"
+        },
+        {
+          "t": "round",
+          "img": "triton",
+          "on": "inverse"
+        }
+      ]
+    },
+    {
+      "say": [
+        "c'est la seule grande lune du système solaire dans ce cas,"
+      ],
+      "note": [
+        {
+          "t": "text",
+          "text": "la seule",
+          "size": "xl",
+          "color": "gold",
+          "on": "seule",
+          "circle": true
+        },
+        {
+          "t": "text",
+          "text": "grande lune comme ça",
+          "size": "m",
+          "on": "grande"
+        }
+      ]
+    },
+    {
+      "say": [
+        "et une explication possible, c'est qu'elle ne serait pas née autour de Neptune, mais qu'elle aurait été capturée par sa gravité."
+      ],
+      "note": [
+        {
+          "t": "text",
+          "text": "pas née là…",
+          "size": "m",
+          "on": "née"
+        },
+        {
+          "t": "text",
+          "text": "capturée !",
+          "size": "xl",
+          "color": "pink",
+          "on": "capturée",
+          "under": true
+        }
+      ]
+    },
+    {
+      "fin": true,
+      "say": [
+        "Abonne-toi pour d'autres histoires sur l'univers, et envoie la vidéo à quelqu'un que ça va faire rêver."
+      ]
+    }
+  ],
+  "caption": "Triton, la grande lune qui tourne à l'envers 🌑\n\nTriton, la plus grande lune de Neptune, a une particularité unique : elle tourne autour de sa planète dans le sens inverse de la rotation de Neptune. On appelle ça une orbite rétrograde, et c'est la seule grande lune du système solaire dans ce cas ! L'explication la plus probable : Triton ne serait pas née autour de Neptune, mais aurait été capturée par sa gravité, peut-être en venant de la lointaine ceinture de Kuiper. Sur l'image, Triton vue par la sonde Voyager 2. Un mystère de l'astronomie.\n\nTu connaissais Triton ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨",
+  "hashtags": [
+    "#triton",
+    "#neptune",
+    "#astronomie",
+    "#systemesolaire",
+    "#universenbref"
+  ],
+  "sources": [
+    "https://science.nasa.gov/neptune/facts/"
+  ],
+  "date": "2026-12-09",
+  "slot": "19:00"
+}
