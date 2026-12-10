@@ -173,5 +173,7 @@
  "sources": [
   "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
   "https://science.nasa.gov/earth/facts/"
- ]
+ ],
+ "date": "2026-12-10",
+ "slot": "12:00"
 }
