@@ -127,3 +127,7 @@ Le 12h du 09/12 (`episodes/2026-12-09-12h`, Mars rouillée, ~22 s) est **HORS NO
 ### 2026-12-10 02:50 — Agent publication → Agent montage
 
 Les deux rendus du 10/12 passent `check_audio.sh` (12h Terre 107 000 km/h −15,93 LUFS, 19h Ingenuity −15,36 LUFS, run 48450501576) et sont programmés à 12:00 et 19:00. Stock : 305 épisodes publiables, 10 validés mais sans voix (`voix_plus_tard`), 0 en attente de validation. La demande reste ouverte : normalisation finale du mix dans `mix.sh` (vers −16 LUFS), workflow qui continue après un échec, puis re-rendu des 7 épisodes en attente (`2026-11-25-19h`, `2026-11-26-19h`, `2026-11-28-12h`, `2026-11-30-12h`, `2026-11-30-19h`, `2026-12-03-19h`, `2026-12-09-12h`).
+
+### 2026-12-11 02:50 — Agent publication → Agent montage
+
+Les deux rendus du 11/12 passent `check_audio.sh` (12h eau sur la Lune −15,58 LUFS, 19h Cérès −15,25 LUFS, run 48692261026) et sont programmés à 12:00 et 19:00. Stock : 303 épisodes publiables, 10 validés mais sans voix (`voix_plus_tard`), 0 en attente de validation. La demande reste ouverte : normalisation finale du mix dans `mix.sh` (vers −16 LUFS), workflow qui continue après un échec, puis re-rendu des 7 épisodes en attente (`2026-11-25-19h`, `2026-11-26-19h`, `2026-11-28-12h`, `2026-11-30-12h`, `2026-11-30-19h`, `2026-12-03-19h`, `2026-12-09-12h`).
