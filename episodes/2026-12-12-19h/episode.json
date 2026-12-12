@@ -1,0 +1,175 @@
+{
+  "format": "planche",
+  "valide": true,
+  "num": 52,
+  "title": "La plus vieille lumière de l'univers",
+  "subject": "Big Bang",
+  "voice": {
+    "id": "TojRWZatQyy9dujEdiQ1",
+    "model": "eleven_multilingual_v2",
+    "tempo": 1.1,
+    "api_speed": 1.1
+  },
+  "images": [],
+  "hook": {
+    "until": 3.0,
+    "top": 200,
+    "lines": [
+      {
+        "text": "Une lumière voyage",
+        "size": 118,
+        "color": "ink"
+      },
+      {
+        "text": "depuis presque",
+        "size": 118,
+        "color": "ink"
+      },
+      {
+        "text": "le BIG BANG ?!",
+        "size": 170,
+        "color": "pink",
+        "under": true,
+        "underColor": "gold"
+      }
+    ]
+  },
+  "center": {
+    "sketch": "star",
+    "tagline": {
+      "text": "la + vieille lumière",
+      "on": "lumière"
+    }
+  },
+  "scenes": [
+    {
+      "say": [
+        "Tu savais qu'il existe une lumière qui voyage depuis presque le début de l'univers ?"
+      ]
+    },
+    {
+      "say": [
+        "L'univers a environ treize virgule huit milliards d'années, et au début, il était si chaud et si dense que la lumière ne pouvait pas circuler,"
+      ],
+      "note": [
+        {
+          "t": "text",
+          "text": "13,8 milliards d'années",
+          "size": "l",
+          "color": "gold",
+          "on": "treize"
+        },
+        {
+          "t": "text",
+          "text": "au début : trop dense",
+          "size": "m",
+          "color": "pink",
+          "on": "dense"
+        },
+        {
+          "t": "sketch",
+          "kind": "hourglass",
+          "on": "années",
+          "row": "same",
+          "scale": 0.6
+        }
+      ]
+    },
+    {
+      "say": [
+        "puis environ trois cent quatre-vingt mille ans après le Big Bang, ce brouillard s'est levé,"
+      ],
+      "note": [
+        {
+          "t": "text",
+          "text": "380 000 ans après :",
+          "size": "l",
+          "color": "pink",
+          "on": "trois cent"
+        },
+        {
+          "t": "text",
+          "text": "le brouillard se lève !",
+          "size": "m",
+          "on": "brouillard"
+        },
+        {
+          "t": "sketch",
+          "kind": "clouds",
+          "on": "brouillard",
+          "row": "same",
+          "scale": 0.6
+        }
+      ]
+    },
+    {
+      "say": [
+        "et la lumière libérée à ce moment-là voyage encore aujourd'hui, on l'appelle le fond diffus cosmologique,"
+      ],
+      "note": [
+        {
+          "t": "text",
+          "text": "elle voyage encore !",
+          "size": "m",
+          "on": "voyage"
+        },
+        {
+          "t": "text",
+          "text": "le fond diffus",
+          "size": "l",
+          "color": "gold",
+          "on": "fond diffus",
+          "circle": true
+        }
+      ]
+    },
+    {
+      "say": [
+        "et le satellite Planck l'a cartographiée en détail, comme une photo de bébé de l'univers."
+      ],
+      "note": [
+        {
+          "t": "text",
+          "text": "le satellite Planck",
+          "size": "m",
+          "on": "Planck"
+        },
+        {
+          "t": "text",
+          "text": "une photo de bébé",
+          "size": "l",
+          "color": "pink",
+          "on": "bébé",
+          "under": true
+        },
+        {
+          "t": "text",
+          "text": "de l'univers !",
+          "size": "m",
+          "color": "pink",
+          "on": "univers"
+        }
+      ]
+    },
+    {
+      "fin": true,
+      "say": [
+        "Abonne-toi pour d'autres histoires sur l'univers, et envoie la vidéo à quelqu'un que ça va faire rêver."
+      ]
+    }
+  ],
+  "caption": "La plus vieille lumière de l'univers ✨\n\nL'univers a environ 13,8 milliards d'années. Au tout début, il était si chaud et si dense que la lumière ne pouvait pas circuler librement. Puis, environ 380 000 ans après le Big Bang, ce « brouillard » s'est dissipé et la lumière a enfin pu voyager. Cette lumière, la plus ancienne de l'univers, nous arrive encore aujourd'hui de toutes les directions : on l'appelle le fond diffus cosmologique. Le satellite Planck de l'ESA l'a cartographiée en détail, comme une photo de bébé de l'univers. Un fait fascinant de cosmologie et d'astronomie.\n\nÇa te donne le vertige ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨",
+  "hashtags": [
+    "#bigbang",
+    "#univers",
+    "#cosmologie",
+    "#astrophysique",
+    "#universenbref"
+  ],
+  "sources": [
+    "https://svs.gsfc.nasa.gov/30133",
+    "https://fr.wikipedia.org/wiki/Fond_diffus_cosmologique"
+  ],
+  "date": "2026-12-12",
+  "slot": "19:00"
+}
