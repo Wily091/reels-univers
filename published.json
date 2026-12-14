@@ -805,5 +805,33 @@
     "scheduledAt": "2026-12-13T19:00:00+01:00",
     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=-915442540209813928",
     "caption": "Une année-lumière n'est pas une durée, c'est une distance 💫\n\nMalgré son nom, l'année-lumière ne mesure pas le temps : c'est la distance parcourue par la lumière en une année. Et la lumière est rapide ! Elle file à environ 300 000 km par seconde, soit l'équivalent de 7,5 fois le tour de la Terre en une seule seconde. En un an, cela représente environ 9 460 milliards de kilomètres. L'étoile la plus proche du Soleil, Proxima du Centaure, se trouve à un peu plus de 4 années-lumière : fais le calcul ! Une notion clé de l'astronomie expliquée simplement.\n\nTu pensais que c'était une durée ? 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#anneelumiere #astronomie #univers #culturegenerale #universenbref"
+  },
+  {
+    "date": "2026-12-14",
+    "slot": "12:00",
+    "folder": "episodes/2026-12-14-12h",
+    "num": 55,
+    "title": "Tu vois la Lune avec plus d'une seconde de retard",
+    "subject": "La Lune",
+    "topics": [
+      "La Lune"
+    ],
+    "posted": false,
+    "error": "check_audio HORS NORME : -14.98 LUFS (cible -16 ±1) au rendu (run 49193467346), reel non publié"
+  },
+  {
+    "date": "2026-12-14",
+    "slot": "19:00",
+    "folder": "episodes/2026-12-14-19h",
+    "num": 56,
+    "title": "Le nuage d'Oort, la frontière qu'on n'a jamais vue",
+    "subject": "Nuage d'Oort",
+    "topics": [
+      "Nuage d'Oort"
+    ],
+    "posted": true,
+    "scheduledAt": "2026-12-14T19:00:00+01:00",
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7007176&openWithPostUuid=265612866265301940",
+    "caption": "Nuage d'Oort : la frontière du système solaire que personne n'a jamais vue 🧊\n\nLe système solaire ne s'arrête pas à Pluton. Bien au-delà de Pluton et de la ceinture de Kuiper, il serait entouré d'une gigantesque coquille d'objets glacés : le nuage d'Oort.\n\nLe plus fou ? Personne ne l'a jamais observé directement. Il est tellement lointain que la NASA n'en possède aucune image. Alors comment savoir qu'il existe ? Grâce aux comètes à très longue période : leurs trajectoires semblent venir de cette région immense. C'est un peu comme deviner qu'une forêt existe en voyant seulement les feuilles que le vent apporte jusqu'à toi.\n\nUne frontière géante, encore invisible : l'un des grands mystères de l'astronomie et de l'espace, à la limite de notre système solaire.\n\nTu savais que le système solaire allait si loin ? Dis-le en commentaire 👇\n\nAbonne-toi à @universenbref pour une nouvelle histoire de l'univers deux fois par jour ✨\n\n#nuagedoort #systemesolaire #comete #science #universenbref"
   }
 ]
