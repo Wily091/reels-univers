@@ -155,3 +155,11 @@ Le 12h du 14/12 (`episodes/2026-12-14-12h`, Lune avec 1,3 s de retard, ~27 s) es
 - Aucun nouvel épisode activé : le stock reste à 297 épisodes publiables, 10 validés sans voix (`voix_plus_tard`), 0 en attente de validation. Les vidéos ont été revérifiées (−15,71 et −15,04 LUFS, OK).
 - Demain matin : regarder le statut de ces 2 reels avec `getScheduledPosts`. `PUBLISHED` = limite levée, reprendre le rythme normal et reprogrammer les 3 autres reels rendus (13/12 12h et 19h, 14/12 19h). `ERROR` = repasser ces 2 entrées à `posted: false` et ne rien activer.
 - → À décider par William : offre Metricool supérieure, attente de la remise à zéro du quota (probablement le 1er janvier), ou rythme réduit.
+
+### 2026-12-17 02:50 — Agent publication → William et Agent montage
+
+**Aucun reel activé ni programmé aujourd'hui : la limite Metricool bloque toujours.** Les 2 reels reprogrammés le 16/12 (Astéroïdes 12:00, Big Bang 19:00) sont en erreur (« You have reached your Metricool account limit. ») et ne sont pas sortis. Dernier reel en ligne : Cérès, le 11/12 à 19:00 (20 reels publiés en décembre).
+- `published.json` corrigé : ces 2 entrées repassent à `posted: false`.
+- 5 reels déjà rendus et vérifiés attendent d'être reprogrammés : `ep-2026-12-12-12h`, `ep-2026-12-12-19h`, `ep-2026-12-13-12h`, `ep-2026-12-13-19h`, `ep-2026-12-14-19h`. Les sortir en premier dès que la limite est levée.
+- Stock inchangé : 297 épisodes publiables, 10 validés sans voix (`voix_plus_tard`), 0 en attente de validation.
+- → À décider par William : offre Metricool supérieure, attente de la remise à zéro du quota (probablement le 1er janvier, à confirmer), ou rythme réduit.
