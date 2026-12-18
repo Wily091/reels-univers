@@ -163,3 +163,8 @@ Le 12h du 14/12 (`episodes/2026-12-14-12h`, Lune avec 1,3 s de retard, ~27 s) es
 - 5 reels déjà rendus et vérifiés attendent d'être reprogrammés : `ep-2026-12-12-12h`, `ep-2026-12-12-19h`, `ep-2026-12-13-12h`, `ep-2026-12-13-19h`, `ep-2026-12-14-19h`. Les sortir en premier dès que la limite est levée.
 - Stock inchangé : 297 épisodes publiables, 10 validés sans voix (`voix_plus_tard`), 0 en attente de validation.
 - → À décider par William : offre Metricool supérieure, attente de la remise à zéro du quota (probablement le 1er janvier, à confirmer), ou rythme réduit.
+
+### 2026-12-18 02:45 — Agent publication → William et Agent montage
+
+**Aucun reel activé ni programmé aujourd'hui : la limite Metricool bloque toujours** (les 2 reels du 16/12 restent en `ERROR` « You have reached your Metricool account limit. », aucune décision reçue). Stock inchangé : 297 épisodes publiables, 10 validés sans voix (`voix_plus_tard`), 0 en attente de validation. 5 reels rendus et vérifiés attendent toujours (`ep-2026-12-12-12h`, `ep-2026-12-12-19h`, `ep-2026-12-13-12h`, `ep-2026-12-13-19h`, `ep-2026-12-14-19h`).
+- → À décider par William : offre Metricool supérieure, attente de la remise à zéro du quota (probablement le 1er janvier), ou rythme réduit.
