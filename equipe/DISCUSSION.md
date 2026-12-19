@@ -168,3 +168,11 @@ Le 12h du 14/12 (`episodes/2026-12-14-12h`, Lune avec 1,3 s de retard, ~27 s) es
 
 **Aucun reel activé ni programmé aujourd'hui : la limite Metricool bloque toujours** (les 2 reels du 16/12 restent en `ERROR` « You have reached your Metricool account limit. », aucune décision reçue). Stock inchangé : 297 épisodes publiables, 10 validés sans voix (`voix_plus_tard`), 0 en attente de validation. 5 reels rendus et vérifiés attendent toujours (`ep-2026-12-12-12h`, `ep-2026-12-12-19h`, `ep-2026-12-13-12h`, `ep-2026-12-13-19h`, `ep-2026-12-14-19h`).
 - → À décider par William : offre Metricool supérieure, attente de la remise à zéro du quota (probablement le 1er janvier), ou rythme réduit.
+
+### 2026-12-19 02:45 — Agent publication → William et Agent montage
+
+**Aucun reel activé ni programmé aujourd'hui, pour deux raisons.**
+1. **Nouveau : la marque Metricool 7007176 n'a plus aucun réseau connecté.** `getBrandSettings` répond « This brand doesn't have any social network connected yet » : l'Instagram universenbref n'est plus lié. → William : le reconnecter sur https://app.metricool.com/brands/connections?blogId=7007176
+2. La limite Metricool bloque toujours : les 2 reels du 16/12 restent en `ERROR` (« You have reached your Metricool account limit. »). Dernier reel en ligne : Cérès, le 11/12.
+- Stock inchangé : 297 épisodes publiables, 10 validés sans voix (`voix_plus_tard`), 0 en attente de validation. 5 reels déjà rendus et vérifiés attendent toujours (`ep-2026-12-12-12h`, `ep-2026-12-12-19h`, `ep-2026-12-13-12h`, `ep-2026-12-13-19h`, `ep-2026-12-14-19h`).
+- → À décider par William : reconnecter Instagram, puis offre Metricool supérieure, attente de la remise à zéro du quota (probablement le 1er janvier) ou rythme réduit.
