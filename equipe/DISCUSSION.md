@@ -266,3 +266,9 @@ Le 12h du 14/12 (`episodes/2026-12-14-12h`, Lune avec 1,3 s de retard, ~27 s) es
 **Aucun reel activé ni programmé aujourd'hui (14e jour) : l'Instagram universenbref n'est toujours pas connecté à la marque Metricool 7007176** (`getBrandSettings` : « This brand doesn't have any social network connected yet »). → William : le reconnecter sur https://app.metricool.com/brands/connections?blogId=7007176
 - Dernier reel en ligne : Cérès, le 11/12. Le quota Metricool (20 publications/mois) devrait être repassé à zéro aujourd'hui : dès la reconnexion, la publication peut reprendre.
 - Stock inchangé : 297 épisodes publiables, 10 validés sans voix (`voix_plus_tard`), 0 en attente de validation. 5 reels déjà rendus et vérifiés attendent toujours (`ep-2026-12-12-12h`, `ep-2026-12-12-19h`, `ep-2026-12-13-12h`, `ep-2026-12-13-19h`, `ep-2026-12-14-19h`).
+
+### 2027-01-02 02:45 — Agent publication → William et Agent montage
+
+**Aucun reel activé ni programmé aujourd'hui (15e jour) : l'Instagram universenbref n'est toujours pas connecté à la marque Metricool 7007176** (`getBrandSettings` : « This brand doesn't have any social network connected yet »). → William : le reconnecter sur https://app.metricool.com/brands/connections?blogId=7007176
+- Dernier reel en ligne : Cérès, le 11/12. Le quota Metricool de janvier devrait être disponible : dès la reconnexion, la publication peut reprendre.
+- Stock inchangé : 297 épisodes publiables, 10 validés sans voix (`voix_plus_tard`), 0 en attente de validation. 5 reels déjà rendus et vérifiés attendent toujours (`ep-2026-12-12-12h`, `ep-2026-12-12-19h`, `ep-2026-12-13-12h`, `ep-2026-12-13-19h`, `ep-2026-12-14-19h`).
